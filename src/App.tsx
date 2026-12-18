@@ -10,15 +10,13 @@ import { Final } from './sections/Final'
 type Screen = 'start' | 'map' | SectionId
 const STEPS: Record<Exclude<SectionId, 'final'>, StepDef[]> = { market: marketSteps, lunch: lunchSteps, week: weekSteps, lost: lostSteps }
 
-/** round clearings painted in the map, in % of the picture (landscape / portrait), one per place */
-// (the old town map for now: its lowest clearing is cut off on a 3:4 tablet, so it is not used)
+/** the five places painted in the park map, in % of the picture (landscape / portrait): market, picnic, house, lake, court */
 const SPOTS: { l: [number, number]; p: [number, number] }[] = [
-  { l: [38.6, 34.5], p: [68, 77.8] },
-  { l: [61.9, 35], p: [25, 62.2] },
-  { l: [85.5, 35], p: [65.4, 47.8] },
-  { l: [20.9, 85], p: [33.5, 35] },
-  { l: [49.3, 83.5], p: [58, 24.2] },
-  { l: [79, 84.5], p: [33, 14.4] },
+  { l: [16, 34], p: [22, 24] },
+  { l: [55, 28], p: [60, 22] },
+  { l: [84, 37], p: [78, 33] },
+  { l: [24, 78], p: [20, 80] },
+  { l: [80, 79], p: [72, 81] },
 ]
 
 export default function App() {

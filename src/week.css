@@ -1,5 +1,4 @@
 /* ---------- Alya's Big Week: the new games ---------- */
-.bg-orman-gol { background: linear-gradient(180deg, #bfe8ff 0%, #d9f5d0 45%, #8fd08a 100%); }
 .bg-pazar, .bg-basket-saha { background-color: #f6e7d6; }
 
 /* chained small games inside one step */
@@ -182,3 +181,5 @@
   .court { flex-basis: 18vh; }
   .talk-model img { width: 44px; height: 44px; }
 }
+
+.balloon-pic { height: clamp(56px, 11vmin, 110px); width: auto; object-fit: contain; filter: drop-shadow(0 4px 6px rgba(40,30,80,.25)); }

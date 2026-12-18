@@ -2853,6 +2853,18 @@
  },
  {
   "voice": "en",
+  "text": "drum"
+ },
+ {
+  "voice": "slow",
+  "text": "drum"
+ },
+ {
+  "voice": "tr",
+  "text": "davul"
+ },
+ {
+  "voice": "en",
   "text": "Mum jumps in the mud with the ducks."
  },
  {

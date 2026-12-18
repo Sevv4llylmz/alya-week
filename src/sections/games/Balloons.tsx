@@ -3,13 +3,13 @@ import { Turtle, Volume2 } from 'lucide-react'
 import type { Word } from '../../content'
 import { play, sfx } from '../../audio'
 import { right, wrong } from '../../game'
-import { Foot, shuffle } from '../../components/ui'
+import { Foot, img, shuffle } from '../../components/ui'
 
 const COLORS = ['#f6b8d0', '#9fe3e1', '#f7d77b', '#d6c2f1', '#a8e0bd', '#ffc387']
 const ABC = 'abcdefghijklmnopqrstuvwxyz'
 
 /** Letter balloons: hear the word, pop its letters in the right order. Wrong letters only wobble. */
-export function Balloons({ words, onDone, count = 6 }: { words: Word[]; onDone: () => void; count?: number }) {
+export function Balloons({ words, onDone, count = 6, pic }: { words: Word[]; onDone: () => void; count?: number; pic?: (w: string) => string | undefined }) {
   const order = useMemo(() => shuffle(words.filter((x) => !x.w.includes(' '))).slice(0, count), [words, count])
   const [i, setI] = useState(0)
   const w = order[i].w
@@ -61,6 +61,7 @@ export function Balloons({ words, onDone, count = 6 }: { words: Word[]; onDone: 
           <button className="btn btn-mint" aria-label="Listen slowly" onClick={() => play('slow', w)}>
             <Turtle size={30} />
           </button>
+          {pic?.(w) && <img key={w} className="balloon-pic" src={img(pic(w)!)} alt="" draggable={false} />}
         </div>
         <div className={'slots' + (done ? ' glow' : '')} data-testid="slots">
           {w.split('').map((ch, k) => (

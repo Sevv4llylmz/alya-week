@@ -23,6 +23,7 @@ import {
   STORY_PLAY,
   U_SENT,
   U_WORDS,
+  U_PICS,
   VERB_ACTS,
   WEEK_PLAN,
   WEEK_REMEMBER,
@@ -202,7 +203,7 @@ export const lostSteps: StepDef[] = [
       <Chain
         onDone={done}
         parts={[
-          { line: LoT.u, render: (d) => <Balloons words={U_WORDS} count={4} onDone={d} /> },
+          { line: LoT.u, render: (d) => <Balloons words={U_WORDS} count={4} onDone={d} pic={(w) => (U_PICS.has(w) ? 'u/' + w : undefined)} /> },
           { line: LoT.train, render: (d) => <Train sentences={U_SENT} count={2} onDone={d} /> },
           { line: STEP.write, render: (d) => <Write items={wordItems(LOST_WRITE)} count={4} onDone={d} /> },
         ]}

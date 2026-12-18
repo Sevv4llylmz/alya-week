@@ -376,7 +376,7 @@ export const LOST_REMEMBER: QA[] = [
   Q('h-again', 'story/dontknow', SAY_Q, A('Can you say it again, please?', 'Tekrar söyler misin, lütfen?'), ['Watch out!', 'Yippee!'], "You don't understand the teacher."),
   Q('h-feel', 'mia/lost', L('How does Mia feel?', 'Mia nasıl hissediyor?'), A("She's scared.", 'Korkuyor.'), ["He's scared.", "She's happy."]),
   Q('h-tired', 'alya/tired', L('Are you OK?', 'İyi misin?'), A("No, I'm not. I'm tired.", 'Hayır, iyi değilim. Yorgunum.'), ["No, I don't. I'm tired.", "Yes, I'm not."]),
-  Q('h-duck', 'u/mud', L('Where is the duck?', 'Ördek nerede?'), A("It's in the mud.", 'Çamurun içinde.'), ["It's under the mud.", "It's on the mud is."], undefined, '🦆'),
+  Q('h-duck', 'u/duck', L('Where is the duck?', 'Ördek nerede?'), A("It's in the mud.", 'Çamurun içinde.'), ["It's under the mud.", "It's on the mud is."], undefined, '🦆'),
   Q('h-where', 'story/lost', L("Where's the lake?", 'Göl nerede?'), A("I don't know. We're lost!", 'Bilmiyorum. Kaybolduk!'), ["It's my lake.", 'Yes, it is.']),
 ]
 export const LOST_TALK: Talk[] = [
@@ -387,7 +387,9 @@ export const LOST_TALK: Talk[] = [
   Tk('lo-asklake', 'story/lost', L('Ask me: where is the lake?', 'Öğretmenine gölün nerede olduğunu sor.'), A("Where's the lake?", 'Göl nerede?'), true),
   Tk('lo-idea', 'story/idea', L("We're bored. Have you got an idea?", 'Sıkıldık. Bir fikrin var mı?'), A("Yes! I've got an idea! Let's play football!", 'Evet! Bir fikrim var! Hadi futbol oynayalım!')),
 ]
-export const U_WORDS: Word[] = [word('duck', 'ördek'), word('mud', 'çamur'), word('jump', 'zıplamak'), word('sun', 'güneş'), word('bus', 'otobüs'), word('cup', 'fincan'), word('mum', 'anne'), word('bug', 'böcek')]
+export const U_WORDS: Word[] = [word('duck', 'ördek'), word('mud', 'çamur'), word('jump', 'zıplamak'), word('sun', 'güneş'), word('bus', 'otobüs'), word('cup', 'fincan'), word('mum', 'anne'), word('bug', 'böcek'), word('drum', 'davul')]
+/** the u-sound words that have a picture (public/assets/u) */
+export const U_PICS = new Set(['duck', 'mud', 'sun', 'bus', 'cup', 'drum', 'bug'])
 export const U_SENT = [
   { en: 'Mum jumps in the mud with the ducks.', tr: 'Annem ördeklerle çamurda zıplıyor.', pic: 'u/mud' },
   { en: 'The duck is in the sun.', tr: 'Ördek güneşte.', pic: 'u/duck' },

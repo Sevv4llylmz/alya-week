@@ -34,6 +34,7 @@ SHEETS = {
     'phonics-u': ('u', ['duck', 'mud', 'sun', 'bus', 'cup', 'drum', 'bug', 'umbrella'], 4, 2),
 }
 HAZE = {'basket-nesne'}
+WHITE = {'phonics-u'}  # drawn on plain white, no transparency
 BGS = ['basket-saha', 'pazar', 'orman-gol', 'harita']
 SIZES = ROOT / 'src' / 'sprites.json'
 sizes = json.loads(SIZES.read_text()) if SIZES.exists() else {}
@@ -127,6 +128,16 @@ def main(only=None):
             # this sheet came with a light see-through haze around the figures: drop it
             arr = np.array(im)
             arr[..., 3] = np.where(arr[..., 3] > 170, arr[..., 3], 0)
+            im = Image.fromarray(arr)
+        if sheet in WHITE:
+            # the white background (near-white pixels joined to the edge) becomes see-through
+            arr = np.array(im)
+            light = (arr[..., :3].min(axis=2) > 228)
+            lab, _ = ndimage.label(light)
+            edge = set(np.unique(np.concatenate([lab[0], lab[-1], lab[:, 0], lab[:, -1]]))) - {0}
+            bgm = np.isin(lab, list(edge))
+            bgm = ndimage.binary_dilation(bgm, iterations=1) & (arr[..., :3].min(axis=2) > 200)
+            arr[..., 3] = np.where(bgm, 0, 255)
             im = Image.fromarray(arr)
         if rows:
             cut_grid(im, folder, names, cols, rows)
