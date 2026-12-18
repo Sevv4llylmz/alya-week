@@ -9,6 +9,7 @@ const base = import.meta.env.BASE_URL + 'audio/'
 let ctx: AudioContext | null = null
 const buffers = new Map<string, AudioBuffer>()
 let current: AudioBufferSourceNode | null = null
+let currentRes: ((v: boolean) => void) | null = null
 let token = 0
 const listeners = new Set<(k: string | null) => void>()
 /** which clip is playing now (to light up its button) */
@@ -66,8 +67,18 @@ function trim(b: AudioBuffer): AudioBuffer {
   return out
 }
 
+/** what the child tapped (or a screen change): everything stops, also the lines waiting in the queue */
 export function stop() {
+  queueGen++
+  queue.length = 0
+  halt()
+}
+function halt() {
   token++
+  // the clip that is cut off still answers its promise (false), so nothing waits on it for ever
+  const r = currentRes
+  currentRes = null
+  if (r) r(false)
   if (current) {
     current.onended = null
     try {
@@ -85,7 +96,7 @@ export function stop() {
 export function play(voice: Voice, text: string): Promise<boolean> {
   // a Turkish line with English words in it: each part in its own voice, one after the other
   if (voice === 'tr' && text.includes('⁨')) return playParts(segments(text))
-  stop()
+  halt()
   const k = keyOf(voice, text)
   const buf = buffers.get(k)
   if (!ctx || !buf) return Promise.resolve(true)
@@ -97,12 +108,14 @@ export function play(voice: Voice, text: string): Promise<boolean> {
     src.connect(ctx!.destination)
     src.onended = () => {
       if (my !== token) return res(false)
+      currentRes = null
       current = null
       duck(false)
       emit(null)
       res(true)
     }
     current = src
+    currentRes = res
     emit(k)
     duck(true)
     src.start()
@@ -110,17 +123,95 @@ export function play(voice: Voice, text: string): Promise<boolean> {
 }
 
 async function playParts(parts: { voice: Voice; text: string }[]) {
-  for (const p of parts) if (!(await play(p.voice, p.text))) return false
-  return true
+  seq++
+  try {
+    for (const p of parts) if (!(await play(p.voice, p.text))) return false
+    return true
+  } finally {
+    seq--
+  }
+}
+
+/*
+ * Lines the game says by itself (a new question, a new step's instruction, the next card) go
+ * through say(): they wait until the clip that is playing now has ended (for example the answer
+ * Alya just chose) instead of cutting it off, and they are heard one after another in order.
+ * A tap on a listen button still plays at once (play), and stop() empties the queue.
+ */
+let seq = 0
+let queueGen = 0
+const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms))
+const busy = () => current !== null || seq > 0
+async function quiet(gen: number, maxWait: number) {
+  const t0 = Date.now()
+  while (busy() && gen === queueGen && Date.now() - t0 < maxWait) await sleep(70)
+}
+type Group = { off: boolean; left: number; done: () => void }
+type Item = { voice: Voice; text: string; delay: number; gen: number; g: Group }
+const queue: Item[] = []
+let running = false
+let lastText = ''
+let lastAt = 0
+async function run() {
+  if (running) return
+  running = true
+  while (queue.length) {
+    const it = queue.shift()!
+    const skip = () => it.g.off || it.gen !== queueGen
+    if (!skip()) {
+      if (it.delay) await sleep(it.delay)
+      await quiet(it.gen, 7000)
+      // the same sentence was just heard (an instruction that is also the question): not twice
+      const again = it.text === lastText && Date.now() - lastAt < 4000
+      if (!skip() && !again) {
+        // (a phone that paused the sound may never report the end: do not wait for ever)
+        const ok = await Promise.race([play(it.voice, it.text), sleep(12000).then(() => true)])
+        if (!ok) it.g.off = true // cut by a tap: the rest of this group is not said
+        lastText = it.text
+        lastAt = Date.now()
+      }
+    }
+    if (--it.g.left === 0) it.g.done()
+  }
+  running = false
+}
+export type Said = (() => void) & { done: Promise<void> }
+/**
+ * Queue one line or a few lines in a row. front: before the lines still waiting (the teacher's
+ * instruction goes before the first question). Returns a cancel function; .done when it is over.
+ */
+export function say(list: { voice: Voice; text: string }[] | { voice: Voice; text: string }, delay = 0, front = false): Said {
+  const items = Array.isArray(list) ? list : [list]
+  let done!: () => void
+  const p = new Promise<void>((r) => (done = r))
+  const g: Group = { off: false, left: items.length, done }
+  const its = items.map((x, k) => ({ voice: x.voice, text: x.text, delay: k ? 0 : delay, gen: queueGen, g }))
+  if (!its.length) done()
+  if (front) queue.unshift(...its)
+  else queue.push(...its)
+  void run()
+  const cancel = (() => void (g.off = true)) as Said
+  cancel.done = p
+  return cancel
+}
+/** only when nothing is playing or waiting (a little cheer must never cut a sentence) */
+export function sayIfIdle(voice: Voice, text: string) {
+  if (busy() || running || queue.length) return
+  void play(voice, text)
 }
 
 /** English, then a short breath, then the Turkish. */
 export async function playBoth(en: string, tr: string) {
-  if (!(await play('en', en))) return false
-  const my = token
-  await new Promise((r) => setTimeout(r, 300))
-  if (my !== token) return false
-  return play('tr', tr)
+  seq++
+  try {
+    if (!(await play('en', en))) return false
+    const my = token
+    await new Promise((r) => setTimeout(r, 300))
+    if (my !== token) return false
+    return await play('tr', tr)
+  } finally {
+    seq--
+  }
 }
 
 // phones pause audio when the page is hidden; wake it up again on the next touch
@@ -344,3 +435,6 @@ if (typeof document !== 'undefined')
       duck(!!current)
     }
   })
+
+// a change in this file while the game is open: reload the page (a hot swap would lose the loaded sounds)
+if (import.meta.hot) import.meta.hot.accept(() => window.location.reload())

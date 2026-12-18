@@ -1,10 +1,14 @@
-import { useEffect, useState, type ReactNode } from 'react'
+import { createContext, useCallback, useContext, useEffect, useState, type ReactNode } from 'react'
 import { Map as MapIcon, Star, Ticket } from 'lucide-react'
 import { SECTIONS, T, type Line, type SectionId } from '../content'
 import { Bg, Header, Steps, img, useSaved } from '../components/ui'
-import { play, sfx, stop } from '../audio'
+import { say, sfx, stop } from '../audio'
 import { Reactions, TicketBadge } from '../components/Fun'
 import { getTickets } from '../game'
+
+/** a part of a step may change the teacher's instruction at the top */
+const LineCtx = createContext<(l: Line) => void>(() => {})
+export const useStepLine = () => useContext(LineCtx)
 
 export interface StepDef {
   name: string
@@ -19,23 +23,28 @@ export function Section({ id, steps, back, finish }: { id: SectionId; steps: Ste
   const [at, setAt] = useState(Math.min(saved, steps.length - 1))
   const [won, setWon] = useState(false)
   const step = steps[at]
-  const go = (k: number) => {
-    stop()
+  const [partLine, setPartLine] = useState<{ at: number; line: Line } | null>(null)
+  const line = partLine && partLine.at === at ? partLine.line : step.line
+  const setLine = useCallback((l: Line) => setPartLine({ at, line: l }), [at])
+  // a tap on the step bar stops the sound; going on by itself lets the last answer finish
+  const go = (k: number, tapped = true) => {
+    if (tapped) stop()
     setAt(k)
     setSaved(k)
   }
   return (
     <div className="screen">
       <Bg name={meta.bg} />
-      <Header line={step.line} back={back} n={meta.n} title={`${meta.en} · ${meta.tr}`} />
+      <Header line={line} back={back} n={meta.n} title={`${meta.en} · ${meta.tr}`} />
       <div className="steps-row">
         <Steps names={steps.map((s) => s.name)} at={at} onPick={go} />
         <TicketBadge />
       </div>
       <Reactions />
+      <LineCtx.Provider value={setLine}>
       <div className="step-area" key={at}>
         {step.render(() => {
-          if (at + 1 < steps.length) go(at + 1)
+          if (at + 1 < steps.length) go(at + 1, false)
           else {
             setSaved(0)
             setWon(true)
@@ -43,6 +52,7 @@ export function Section({ id, steps, back, finish }: { id: SectionId; steps: Ste
           }
         })}
       </div>
+      </LineCtx.Provider>
       {won && <WinCard title={`${meta.en} · ${meta.tr}`} onMap={back} />}
     </div>
   )
@@ -54,8 +64,7 @@ function WinCard({ title, onMap }: { title: string; onMap: () => void }) {
   useEffect(() => {
     sfx('star')
     sfx('applause')
-    const t = setTimeout(() => play('en', line.en), 400)
-    return () => clearTimeout(t)
+    return say({ voice: 'en', text: line.en }, 400)
   }, [line.en])
   return (
     <div className="win-overlay" data-testid="win">

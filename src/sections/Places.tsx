@@ -63,8 +63,7 @@ const shopRound = (s: (typeof SHOP)[number]): Round => ({
     </span>
   ),
   caption: <AskTr line={MT.shop} />,
-  captionDone: <Solved tr={s.a.tr}>{s.a.en}</Solved>,
-  options: [s.a.en, ...s.wrong].map((o) => ({ id: o, body: <span className="opt-text">{o}</span> })),
+  options: [s.a.en, ...s.wrong].map((o) => ({ id: o, body: <span className="opt-text">{o}</span>, tr: o === s.a.en ? s.a.tr : undefined })),
   answer: s.a.en,
   say: { voice: 'alya', text: s.a.en },
 })
@@ -90,7 +89,7 @@ export const marketSteps: StepDef[] = [
         onDone={done}
         parts={[
           { line: MT.play, render: (d) => <Quiz rounds={[...shuffle(MARKET_PLAY.slice(0, 5)).slice(0, 4), ...shuffle(MARKET_PLAY.slice(5)).slice(0, 3)].map((q) => qaRound(q))} onDone={d} /> },
-          { line: MT.shop, render: (d) => <Quiz rounds={shuffle(SHOP).slice(0, 3).map(shopRound)} onDone={d} /> },
+          { line: MT.list, render: (d) => <Quiz rounds={shuffle(SHOP).slice(0, 3).map(shopRound)} onDone={d} /> },
         ]}
       />
     ),
@@ -114,7 +113,6 @@ const verbRound = (id: string): Round => {
   const a = actById(id)
   return {
     key: 'v-' + id,
-    ask: { voice: 'en', text: a.w },
     visual: <Pic k={a.pic} />,
     caption: (
       <span className="q-text">
@@ -138,9 +136,7 @@ const planRound = (p: (typeof WEEK_PLAN)[number]): Round => {
         <Pic k={a.pic} cls="plan-pic" />
       </span>
     ),
-    caption: <AskTr line={WT.plan} />,
-    captionDone: <Solved tr={ok.tr}>{ok.en}</Solved>,
-    options: [ok.en, `I ${a.w} on ${p.wrongDay}s.`, `I ${actById(p.wrongAct).w} on ${p.day}s.`].map((o) => ({ id: o, body: <span className="opt-text">{o}</span> })),
+    options: [ok.en, `I ${a.w} on ${p.wrongDay}s.`, `I ${actById(p.wrongAct).w} on ${p.day}s.`].map((o) => ({ id: o, body: <span className="opt-text">{o}</span>, tr: o === ok.en ? ok.tr : undefined })),
     answer: ok.en,
     say: { voice: 'alya', text: ok.en },
   }

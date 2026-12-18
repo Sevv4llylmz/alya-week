@@ -115,17 +115,17 @@ export interface Fv extends Word {
 }
 const FV_ = (id: string, w: string, tr: string, kind: Fv['kind']): Fv => ({ id, kind, ...word(w, tr) })
 export const FV: Fv[] = [
-  FV_('pears', 'pears', 'armut', 'fruit'),
-  FV_('peaches', 'peaches', 'şeftali', 'fruit'),
-  FV_('pineapples', 'pineapples', 'ananas', 'fruit'),
-  FV_('oranges', 'oranges', 'portakal', 'fruit'),
-  FV_('coconuts', 'coconuts', 'hindistan cevizi', 'fruit'),
-  FV_('tomatoes', 'tomatoes', 'domates', 'fruit'),
+  FV_('pears', 'pears', 'armutlar', 'fruit'),
+  FV_('peaches', 'peaches', 'şeftaliler', 'fruit'),
+  FV_('pineapples', 'pineapples', 'ananaslar', 'fruit'),
+  FV_('oranges', 'oranges', 'portakallar', 'fruit'),
+  FV_('coconuts', 'coconuts', 'hindistan cevizleri', 'fruit'),
+  FV_('tomatoes', 'tomatoes', 'domatesler', 'fruit'),
   FV_('broccoli', 'broccoli', 'brokoli', 'vegetable'),
-  FV_('onions', 'onions', 'soğan', 'vegetable'),
-  FV_('mushrooms', 'mushrooms', 'mantar', 'vegetable'),
-  FV_('beans', 'green beans', 'taze fasulye', 'vegetable'),
-  FV_('potatoes', 'potatoes', 'patates', 'vegetable'),
+  FV_('onions', 'onions', 'soğanlar', 'vegetable'),
+  FV_('mushrooms', 'mushrooms', 'mantarlar', 'vegetable'),
+  FV_('beans', 'green beans', 'taze fasulyeler', 'vegetable'),
+  FV_('potatoes', 'potatoes', 'patatesler', 'vegetable'),
   FV_('corn', 'corn', 'mısır', 'vegetable'),
 ]
 export const MARKET_LEARN: { pic: string; l: Line }[] = [
@@ -140,6 +140,7 @@ export const MARKET_LEARN: { pic: string; l: Line }[] = [
 export const MT = {
   play: L('Fruit or vegetable? Where does it grow? Then go shopping!', 'Meyve mi sebze mi? Nerede yetişir? Sonra pazardan alışveriş yap!'),
   shop: L('Hello! What would you like?', 'Merhaba! Ne istersin?'),
+  list: L('Look at your shopping list. Ask the seller!', 'Alışveriş listene bak. Satıcıdan iste!'),
 }
 const FRUIT_A = A("It's a fruit.", 'Bu bir meyve.')
 const VEG_A = A("It's a vegetable.", 'Bu bir sebze.')
@@ -176,7 +177,7 @@ export const MARKET_TALK: Talk[] = [
   Tk('t-fav', 'fv/pears', L("What's your favourite fruit?", 'En sevdiğin meyve hangisi?'), A('My favourite fruit is peaches.', 'En sevdiğim meyve şeftali.')),
   Tk('t-hungry', 'alya/hungry', L('Are you hungry?', 'Acıktın mı?'), A('Yes, I am. Can I have an apple, please?', 'Evet, acıktım. Bir elma alabilir miyim, lütfen?')),
   Tk('t-broc', 'fv/broccoli', L('Do you want some broccoli?', 'Biraz brokoli ister misin?'), A('No, thank you!', 'Hayır, teşekkür ederim!')),
-  Tk('t-askveg', 'fv/corn', L("Ask me: what's my favourite vegetable?", 'Öğretmenine en sevdiği sebzeyi sor.'), A("What's your favourite vegetable?", 'En sevdiğin sebze hangisi?'), true),
+  Tk('t-askveg', 'fv/corn', L('Ask me about my favourite vegetable!', 'Öğretmenine en sevdiği sebzeyi sor.'), A("What's your favourite vegetable?", 'En sevdiğin sebze hangisi?'), true),
   Tk('t-many', 'fv/oranges', L('How many fruits and vegetables do you eat every day?', 'Her gün kaç tane meyve ve sebze yiyorsun?'), A('I eat four every day.', 'Her gün dört tane yerim.')),
   Tk('t-askbuy', 'fv/pears', L('Ask the shop for three pears.', 'Pazarcıdan üç armut iste.'), A('Can I have three pears, please?', 'Üç armut alabilir miyim, lütfen?'), true),
   Tk('t-bag', 'newold/box-new', L('Is your bag new or old?', 'Çantan yeni mi, eski mi?'), A('My bag is new.', 'Çantam yeni.')),
@@ -232,7 +233,7 @@ export const LUNCH_TALK: Talk[] = [
   Tk('lt-box', 'lunch/open', L("What's in your lunchbox today?", 'Bugün beslenme çantanda ne var?'), A("I've got a sandwich, an apple and some juice.", 'Bir sandviçim, bir elmam ve biraz meyve suyum var.')),
   Tk('lt-brother', 'family/dad', L('Have you got a brother or a sister?', 'Erkek ya da kız kardeşin var mı?'), A("No, I haven't. Or: Yes, I have. I've got a brother.", 'Hayır, yok. Ya da: Evet, var. Bir erkek kardeşim var.')),
   Tk('lt-friend', 'friend/mia-apple', L("Who's your best friend?", 'En iyi arkadaşın kim?'), A('My best friend is Mia.', 'En iyi arkadaşım Mia.')),
-  Tk('lt-askmum', 'family/mum', L("Ask your mum: what's her favourite fruit?", 'Annene en sevdiği meyveyi sor.'), A("Mum, what's your favourite fruit?", 'Anne, en sevdiğin meyve hangisi?'), true),
+  Tk('lt-askmum', 'family/mum', L('Ask your mum about her favourite fruit!', 'Annene en sevdiği meyveyi sor.'), A("Mum, what's your favourite fruit?", 'Anne, en sevdiğin meyve hangisi?'), true),
   Tk('lt-monster', 'momo/sandwich', L("Make a monster sandwich! What's in it?", 'Bir canavar sandviçi yap! İçinde ne var?'), A("I've got a ball, a doll and a car in it. Yummy!", 'İçinde bir top, bir oyuncak bebek ve bir araba var. Nefis!')),
   Tk('lt-new', 'newold/box-new', L('Is your lunchbox new or old?', 'Beslenme çantan yeni mi, eski mi?'), A('My lunchbox is new.', 'Beslenme çantam yeni.')),
   Tk('lt-askgrandma', 'family/grandma', L('Ask Grandma: how is she?', 'Anneannene nasıl olduğunu sor.'), A('Grandma, how are you?', 'Anneanne, nasılsın?'), true),
@@ -326,11 +327,11 @@ export const WEEK_REMEMBER: QA[] = [
 ]
 export const WEEK_TALK: Talk[] = [
   Tk('wt-sat', 'act/friends', L('What do you do on Saturdays?', 'Cumartesileri ne yaparsın?'), A('I play with friends on Saturdays.', 'Cumartesileri arkadaşlarımla oynarım.')),
-  Tk('wt-ask', 'act/tv', L('Ask me: what do I do on Saturdays?', 'Öğretmenine cumartesileri ne yaptığını sor.'), A('What do you do on Saturdays?', 'Cumartesileri ne yaparsın?'), true),
+  Tk('wt-ask', 'act/tv', L('Ask me about my Saturdays!', 'Öğretmenine cumartesileri ne yaptığını sor.'), A('What do you do on Saturdays?', 'Cumartesileri ne yaparsın?'), true),
   Tk('wt-about', 'act/swim', L('I go swimming on Mondays. What about you?', 'Ben pazartesileri yüzmeye giderim. Ya sen?'), A('I play tennis on Mondays.', 'Ben pazartesileri tenis oynarım.')),
   Tk('wt-call', 'fam/call', L('Grandma is calling! Say hello.', 'Anneannen arıyor! Ona merhaba de.'), A('Hello, Grandma! How are you? See you on Sunday!', 'Merhaba anneanne! Nasılsın? Pazar günü görüşürüz!')),
   Tk('wt-fav', 'act/toys', L("What's your favourite day?", 'En sevdiğin gün hangisi?'), A('My favourite day is Saturday!', 'En sevdiğim gün cumartesi!')),
-  Tk('wt-askbike', 'newold/bike-old', L('Ask me: is my bike new or old?', 'Öğretmenine bisikletinin yeni mi eski mi olduğunu sor.'), A('Is your bike new or old?', 'Bisikletin yeni mi, eski mi?'), true),
+  Tk('wt-askbike', 'newold/bike-old', L('Ask me about my bike!', 'Öğretmenine bisikletinin yeni mi eski mi olduğunu sor.'), A('Is your bike new or old?', 'Bisikletin yeni mi, eski mi?'), true),
   Tk('wt-help', 'fam/salad', L('When do you help Mum in the kitchen?', 'Annene mutfakta ne zaman yardım edersin?'), A('I help Mum on Sundays.', 'Pazar günleri anneme yardım ederim.')),
 ]
 export const WEEK_WRITE: WriteWord[] = [
@@ -384,7 +385,7 @@ export const LOST_TALK: Talk[] = [
   Tk('lo-fell', 'mia/fell', L('Your friend falls down. What do you say?', 'Arkadaşın düştü. Ne dersin?'), A('Are you OK? Come with me.', 'İyi misin? Benimle gel.')),
   Tk('lo-apple', 'story/here', L('Mum gives you an apple. What do you say?', 'Annen sana bir elma veriyor. Ne dersin?'), A('Thank you very much, Mum!', 'Çok teşekkür ederim, anne!')),
   Tk('lo-again', 'story/dontknow', L("You don't understand me. What do you say?", 'Öğretmenini anlamadın. Ne dersin?'), A('Can you say it again, please?', 'Tekrar söyler misin, lütfen?')),
-  Tk('lo-asklake', 'story/lost', L('Ask me: where is the lake?', 'Öğretmenine gölün nerede olduğunu sor.'), A("Where's the lake?", 'Göl nerede?'), true),
+  Tk('lo-asklake', 'story/lost', L("You can't find the lake. Ask me!", 'Gölü bulamıyorsun. Öğretmenine gölün nerede olduğunu sor.'), A("Where's the lake?", 'Göl nerede?'), true),
   Tk('lo-idea', 'story/idea', L("We're bored. Have you got an idea?", 'Sıkıldık. Bir fikrin var mı?'), A("Yes! I've got an idea! Let's play football!", 'Evet! Bir fikrim var! Hadi futbol oynayalım!')),
 ]
 export const U_WORDS: Word[] = [word('duck', 'ördek'), word('mud', 'çamur'), word('jump', 'zıplamak'), word('sun', 'güneş'), word('bus', 'otobüs'), word('cup', 'fincan'), word('mum', 'anne'), word('bug', 'böcek'), word('drum', 'davul')]

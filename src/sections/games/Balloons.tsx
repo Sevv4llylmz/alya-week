@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState } from 'react'
 import { Turtle, Volume2 } from 'lucide-react'
 import type { Word } from '../../content'
-import { play, sfx } from '../../audio'
+import { play, say, sfx } from '../../audio'
 import { right, wrong } from '../../game'
 import { Foot, img, shuffle } from '../../components/ui'
 
@@ -31,8 +31,7 @@ export function Balloons({ words, onDone, count = 6, pic }: { words: Word[]; onD
   const done = popped.length === w.length
   useEffect(() => {
     setPopped([])
-    const t = setTimeout(() => play('en', w), 300)
-    return () => clearTimeout(t)
+    return say({ voice: 'en', text: w }, 300)
   }, [w])
 
   function tap(b: { id: string; ch: string }) {

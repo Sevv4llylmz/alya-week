@@ -1,7 +1,7 @@
 import { useMemo, useState } from 'react'
 import { Play } from 'lucide-react'
 import { ACTS, DAYS, POEM_END, POEM_TITLE, WT, poemLine, type Act } from '../../content'
-import { play, sfx } from '../../audio'
+import { play, say, sfx } from '../../audio'
 import { right, wrong } from '../../game'
 import { Foot, shuffle } from '../../components/ui'
 import { Pic } from '../common'
@@ -19,7 +19,7 @@ export function DayOrder({ onDone }: { onDone: () => void }) {
       setDone(done + 1)
       if (done + 1 === DAYS.length) {
         right()
-        setTimeout(() => play('en', WT.chant.en), 900)
+        say({ voice: 'en', text: WT.chant.en }, 300)
       } else sfx('pop')
     } else {
       wrong()

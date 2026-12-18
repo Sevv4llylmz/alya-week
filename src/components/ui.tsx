@@ -1,6 +1,6 @@
 import { useEffect, useState, type ReactNode } from 'react'
 import { ArrowRight, Map as MapIcon, Music, RotateCcw, Volume2, VolumeX } from 'lucide-react'
-import { isMusicOn, onMusic, onPlaying, play, stop, toggleMusic, type keyOf } from '../audio'
+import { isMusicOn, onMusic, onPlaying, play, say, stop, toggleMusic, type keyOf } from '../audio'
 import type { Line, Voice } from '../content'
 
 export const img = (k: string) => `${import.meta.env.BASE_URL}assets/${k}.webp`
@@ -71,7 +71,7 @@ export function Header({ line, back, n, title, pose = 'teacher/talk' }: { line: 
   const [showTr, setShowTr] = useState(false)
   useEffect(() => {
     setShowTr(false)
-    play('en', line.en)
+    return say({ voice: 'en', text: line.en }, 0, true)
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [line.en])
   return (

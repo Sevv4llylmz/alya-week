@@ -1,6 +1,6 @@
 import { useMemo, useState } from 'react'
 import { Check, MessageSquareText, RotateCcw, Turtle, Volume2 } from 'lucide-react'
-import { play, sfx } from '../../audio'
+import { play, say, sfx } from '../../audio'
 import { oops, right } from '../../game'
 import type { Voice, WriteWord } from '../../content'
 import { Foot, img, shuffle } from '../../components/ui'
@@ -42,7 +42,7 @@ export function Write({ items, onDone, count = 6 }: { items: WriteItem[]; onDone
     setAttempt(0)
     if (i + 1 < order.length) {
       setI(i + 1)
-      setTimeout(() => play(order[i + 1].say.voice, order[i + 1].say.text), 200)
+      say(order[i + 1].say, 200)
     } else onDone()
   }
   return (

@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState } from 'react'
 import { Check, Map as MapIcon, Mic, RotateCcw, Trophy, Volume2, X } from 'lucide-react'
 import { FINAL_Q, FINAL_TALK, FT, SPELLS, WHICH, type QA, type Spell, type Talk } from '../content'
-import { play, sfx, stop } from '../audio'
+import { play, say, sfx } from '../audio'
 import { right as won, wrong as missed } from '../game'
 import { Bg, Choice, Header, img, shuffle, type Mark } from '../components/ui'
 import { TicketBadge } from '../components/Fun'
@@ -38,6 +38,8 @@ export function Final({ back, finish }: { back: () => void; finish: () => void }
   const [ball, setBall] = useState<'' | 'in' | 'out' | 'zoe'>('')
   const [first, setFirst] = useState(true)
   const [solved, setSolved] = useState(false)
+  // Next shot appears when the answer has been heard to the end
+  const [heard, setHeard] = useState(false)
   const [bad, setBad] = useState<string[]>([])
   const [talkPhase, setTalkPhase] = useState<'think' | 'model'>('think')
   const [banner, setBanner] = useState<string | null>(null)
@@ -58,18 +60,17 @@ export function Final({ back, finish }: { back: () => void; finish: () => void }
     if (!started || !shot) return
     setFirst(true)
     setSolved(false)
+    setHeard(false)
     setBad([])
     setTalkPhase('think')
     setPose('dribble')
     setZoePose('dribble')
     setBall('')
     if (shot.kind === 'spell') {
-      const t = setTimeout(() => play('en', shot.s.w), 900)
-      return () => clearTimeout(t)
+      return say({ voice: 'en', text: shot.s.w }, 900)
     }
     if (shot.kind === 'talk') {
-      const t = setTimeout(() => play('en', shot.t.q.en), 900)
-      return () => clearTimeout(t)
+      return say({ voice: 'en', text: shot.t.q.en }, 900)
     }
   }, [started, qi, si])
 
@@ -91,8 +92,8 @@ export function Final({ back, finish }: { back: () => void; finish: () => void }
     if (solved) return
     if (o === answer) {
       setSolved(true)
-      if (shot!.kind === 'qa') setTimeout(() => play('alya', answer), first ? 1300 : 200)
-      else setTimeout(() => play('en', answer), first ? 1300 : 200)
+      // heard after the ball has flown; a quick "Next shot" does not cut it (the next question waits)
+      void say({ voice: shot!.kind === 'qa' ? 'alya' : 'en', text: answer }, first ? 1300 : 200).done.then(() => setHeard(true))
       if (first) score(true)
       else sfx('good')
     } else {
@@ -104,7 +105,6 @@ export function Final({ back, finish }: { back: () => void; finish: () => void }
     }
   }
   function next() {
-    stop()
     if (si + 1 < shots[qi].length) return setSi(si + 1)
     if (qi + 1 < shots.length) {
       setBanner(FT.q[qi + 1].en)
@@ -191,10 +191,10 @@ export function Final({ back, finish }: { back: () => void; finish: () => void }
                   </div>
                   {!solved && (
                     <div className="talk-check">
-                      <button className="btn btn-orange self-btn" onClick={() => (setSolved(true), setFirst(false), score(false))}>
+                      <button className="btn btn-orange self-btn" onClick={() => (setSolved(true), setHeard(true), setFirst(false), score(false))}>
                         <X size={24} /> Söyleyemedim
                       </button>
-                      <button className="btn btn-teal self-btn" onClick={() => (setSolved(true), score(true))}>
+                      <button className="btn btn-teal self-btn" onClick={() => (setSolved(true), setHeard(true), score(true))}>
                         <Check size={24} strokeWidth={3} /> Doğru söyledim
                       </button>
                     </div>
@@ -240,7 +240,7 @@ export function Final({ back, finish }: { back: () => void; finish: () => void }
             </div>
           </div>
         ) : null}
-        {started && solved && !end && (
+        {started && solved && heard && !end && (
           <button className="btn btn-teal big-btn pulse final-next" onClick={next}>
             {si + 1 < (shots[qi]?.length ?? 0) || qi + 1 < shots.length ? 'Next shot' : 'Final whistle'} 🏀
           </button>
@@ -271,7 +271,9 @@ export function Final({ back, finish }: { back: () => void; finish: () => void }
 function EndCard({ win, alya, zoe, onMap, again }: { win: boolean; alya: number; zoe: number; onMap: () => void; again: () => void }) {
   useEffect(() => {
     sfx('whistle')
-    setTimeout(() => (sfx(win ? 'applause' : 'aww'), play('en', win ? FT.win.en : FT.lose.en)), 600)
+    const t = setTimeout(() => sfx(win ? 'applause' : 'aww'), 600)
+    const off = say({ voice: 'en', text: win ? FT.win.en : FT.lose.en }, 600)
+    return () => (clearTimeout(t), off())
   }, [win])
   return (
     <div className="win-overlay" data-testid="win">

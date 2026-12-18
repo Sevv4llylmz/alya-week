@@ -1,7 +1,7 @@
 import { useMemo, useState } from 'react'
 import { Check, Dices } from 'lucide-react'
 import { DICE, LT } from '../../content'
-import { play, sfx } from '../../audio'
+import { play, say, sfx } from '../../audio'
 import { right, wrong } from '../../game'
 import { Choice, Foot, shuffle, type Mark } from '../../components/ui'
 import { Pic } from '../common'
@@ -40,7 +40,7 @@ export function Dice({ onDone, rolls = 6 }: { onDone: () => void; rolls?: number
       play('alya', face.a.en)
       setPhase('ok')
       if (face.pic) setBox((b) => [...b, face.pic])
-      if (i === order.length - 1) setTimeout(() => play('alya', LT.full.en), 1800)
+      if (i === order.length - 1) say({ voice: 'alya', text: LT.full.en }, 300)
     } else {
       wrong()
       setBad((b) => [...b, o])

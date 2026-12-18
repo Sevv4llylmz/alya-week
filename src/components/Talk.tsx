@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
 import { Check, Mic, RotateCcw, Volume2 } from 'lucide-react'
-import { play } from '../audio'
+import { play, say } from '../audio'
 import { oops, right } from '../game'
 import { TALK_UI, type Talk } from '../content'
 import { AskTr, Pic } from '../sections/common'
@@ -17,8 +17,7 @@ export function TalkCards({ items, onDone, doneLabel = 'Next' }: { items: Talk[]
   const t = items[i]
   useEffect(() => {
     setPhase('think')
-    const id = setTimeout(() => play('en', t.q.en), 200)
-    return () => clearTimeout(id)
+    return say({ voice: 'en', text: t.q.en })
   }, [t.key, t.q.en])
   return (
     <>
@@ -39,7 +38,7 @@ export function TalkCards({ items, onDone, doneLabel = 'Next' }: { items: Talk[]
               <div className="talk-hint">
                 <Mic size={26} /> {t.ask ? 'Soruyu sen kur ve öğretmenine sor!' : 'Önce kendi cevabını sesli söyle!'}
               </div>
-              <button className="btn btn-teal big-btn" onClick={() => (setPhase('model'), play('alya', t.model.en))}>
+              <button className="btn btn-teal big-btn" onClick={() => (setPhase('model'), say({ voice: 'alya', text: t.model.en }))}>
                 <Mic size={28} /> {TALK_UI.said}
               </button>
             </>

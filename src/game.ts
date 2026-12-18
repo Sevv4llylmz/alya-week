@@ -3,7 +3,7 @@
  * a streak (3 right in a row = fireworks) and Alya's quick happy / sad reaction.
  * Every activity calls right() or wrong(); the little overlays listen.
  */
-import { play, sfx } from './audio'
+import { sayIfIdle, sfx } from './audio'
 import { PRAISE } from './content'
 
 type Ev = { kind: 'right' | 'wrong' | 'oops'; streak: number; tickets: number }
@@ -30,7 +30,7 @@ export function right(opts: { quiet?: boolean; cheer?: boolean } = {}) {
   }
   if (!opts.quiet) sfx('good')
   // every third right answer in a row: fireworks and a cheer (after the answer's own sound)
-  if (streak % 3 === 0 && opts.cheer !== false) setTimeout(() => (sfx('star'), play('en', PRAISE[(streak / 3) % PRAISE.length])), 1300)
+  if (streak % 3 === 0 && opts.cheer !== false) setTimeout(() => (sfx('star'), sayIfIdle('en', PRAISE[(streak / 3) % PRAISE.length])), 1300)
   subs.forEach((f) => f({ kind: 'right', streak, tickets }))
 }
 /** she says herself that she got it wrong (writing): no buzzer, but it counts as a miss */

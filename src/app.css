@@ -319,7 +319,8 @@ html, body, #root { height: 100%; overflow: hidden; }
 /* landscape map: always the whole width, so no place is cut off on 4:3 tablets; the gap above and below
    shows the same map blurred */
 .map-cover::before { content: ''; position: absolute; inset: -30px; background: var(--map) center / cover no-repeat; filter: blur(16px) saturate(1.1); }
-.map-box.l { width: 100vw; height: auto; aspect-ratio: 1672 / 941; }
+.map-box.l { width: min(100vw, calc(100dvh * 1672 / 941)); height: auto; aspect-ratio: 1672 / 941; }
+/* the whole picture is shown on every screen (a wide computer screen: the blurred map fills the sides) */
 
 /* phones: only the open step shows its name, the others are small numbered dots, so the list stays on one line */
 @media (max-width: 820px) {

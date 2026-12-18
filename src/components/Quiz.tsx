@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState, type ReactNode } from 'react'
 import { Check, Volume2 } from 'lucide-react'
-import { play } from '../audio'
+import { play, say } from '../audio'
 import { right as won, wrong as missed } from '../game'
 import { PRAISE, type Voice } from '../content'
 import { Choice, Foot, pick, shuffle, type Mark } from './ui'
@@ -41,14 +41,16 @@ export function Quiz({ rounds: given, onDone, doneLabel = 'Next' }: { rounds: Ro
   const [i, setI] = useState(0)
   const [wrong, setWrong] = useState<string[]>([])
   const [right, setRight] = useState(false)
+  // Next opens once the answer has been heard to the end (no answer cut off, no half sentence left over)
+  const [heard, setHeard] = useState(false)
   const r = rounds[i]
   const opts = useMemo(() => shuffle(r.options), [r.key])
   useEffect(() => {
     setWrong([])
     setRight(false)
+    setHeard(false)
     if (r.ask) {
-      const t = setTimeout(() => play(r.ask!.voice, r.ask!.text), 150)
-      return () => clearTimeout(t)
+      return say(r.ask)
     }
   }, [r.key])
 
@@ -57,8 +59,9 @@ export function Quiz({ rounds: given, onDone, doneLabel = 'Next' }: { rounds: Ro
     if (id === r.answer) {
       setRight(true)
       won()
-      if (r.say) play(r.say.voice, r.say.text)
-      else play('en', pick(PRAISE))
+      const key = r.key
+      const p = r.say ? play(r.say.voice, r.say.text) : play('en', pick(PRAISE))
+      void Promise.race([p, new Promise((res) => setTimeout(res, 6000))]).then(() => setHeard((h) => h || key === rounds[i].key))
     } else {
       missed()
       setWrong((w) => [...w, id])
@@ -99,7 +102,7 @@ export function Quiz({ rounds: given, onDone, doneLabel = 'Next' }: { rounds: Ro
             ))}
           </span>
         }
-        ready={right}
+        ready={right && heard}
         next={() => (i + 1 < rounds.length ? setI(i + 1) : onDone())}
         nextLabel={i + 1 < rounds.length ? 'Next' : doneLabel}
       />

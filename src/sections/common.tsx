@@ -1,8 +1,8 @@
-import { useEffect, useState, type ReactNode } from 'react'
-import { Volume2 } from 'lucide-react'
+import { useLayoutEffect, useState, type ReactNode } from 'react'
 import type { Line, QA, Voice } from '../content'
 import type { FlipCard } from '../components/Deck'
-import { Solved, type Round } from '../components/Quiz'
+import { type Round } from '../components/Quiz'
+import { useStepLine } from './Section'
 import { img } from '../components/ui'
 import { play } from '../audio'
 
@@ -60,8 +60,8 @@ export const qaRound = (q: QA, extra: Partial<Round> = {}): Round => {
         <AskTr line={q.ask} />
       </>
     ),
-    captionDone: <Solved tr={q.answer.tr}>{q.answer.en}</Solved>,
-    options: [q.answer.en, ...q.wrong].map((o) => ({ id: o, body: <span className="opt-text">{o}</span> })),
+    // the question stays on screen (question + answer together); the Turkish appears in the green answer
+    options: [q.answer.en, ...q.wrong].map((o) => ({ id: o, body: <span className="opt-text">{o}</span>, tr: o === q.answer.en ? q.answer.tr : undefined })),
     answer: q.answer.en,
     say: { voice: 'alya', text: q.answer.en },
     layout: 'words',
@@ -87,36 +87,19 @@ export const picCard = (key: string, pic: string | undefined, en: string, tr: st
 export const lineCard = (key: string, pic: string | undefined, l: Line, voice: Voice = 'en', icon?: string) => picCard(key, pic, l.en, l.tr, { voice, icon, big: false })
 
 /**
- * Several small games in one step. Each part may have its own instruction: it is shown in a thin
- * band above the game and spoken when the part starts.
+ * Several small games in one step. A part with its own instruction puts it in the teacher's bubble
+ * at the top (the one place for instructions, with its TR button and speaker); nothing is repeated
+ * above the game.
  */
 export function Chain({ parts, onDone }: { parts: { line?: Line; render: (done: () => void) => ReactNode }[]; onDone: () => void }) {
   const [k, setK] = useState(0)
+  const setLine = useStepLine()
   const part = parts[k]
-  useEffect(() => {
-    if (k > 0 && part.line) {
-      const t = setTimeout(() => play('en', part.line!.en), 150)
-      return () => clearTimeout(t)
-    }
-  }, [k, part.line])
+  useLayoutEffect(() => {
+    if (k > 0 && part.line) setLine(part.line)
+  }, [k, part.line, setLine])
   return (
     <div className="chain" key={k}>
-      {parts.length > 1 && k > 0 && part.line && (
-        <div className="chain-sub">
-          <span className="chain-n">
-            {k + 1}/{parts.length}
-          </span>
-          {/* the first part's instruction is already in the teacher's bubble */}
-          {k > 0 && (
-            <>
-              <AskTr line={part.line} />
-              <button className="btn btn-sun round small-spk" aria-label="Listen" onClick={() => play('en', part.line!.en)}>
-                <Volume2 size={22} />
-              </button>
-            </>
-          )}
-        </div>
-      )}
       {part.render(() => (k + 1 < parts.length ? setK(k + 1) : onDone()))}
     </div>
   )

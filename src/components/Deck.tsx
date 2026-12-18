@@ -1,6 +1,6 @@
 import { useEffect, useState, type ReactNode } from 'react'
 import { ArrowLeft, ArrowRight, RotateCcw, Volume2 } from 'lucide-react'
-import { play, playBoth } from '../audio'
+import { play, playBoth, say } from '../audio'
 import type { Voice } from '../content'
 import { Foot } from './ui'
 
@@ -30,6 +30,8 @@ export function Deck({ cards, onDone, wide = false }: { cards: FlipCard[]; onDon
   useEffect(() => {
     setFlipped(false)
     setSeen((s) => new Set(s).add(i))
+    // the first card waits for the instruction; later cards come from a tap and speak at once
+    if (i === 0) return say(c.say)
     const t = setTimeout(() => sayAll(c.say), 120)
     return () => clearTimeout(t)
     // eslint-disable-next-line react-hooks/exhaustive-deps

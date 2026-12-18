@@ -121,7 +121,7 @@
  },
  {
   "voice": "tr",
-  "text": "armut"
+  "text": "armutlar"
  },
  {
   "voice": "en",
@@ -133,7 +133,7 @@
  },
  {
   "voice": "tr",
-  "text": "şeftali"
+  "text": "şeftaliler"
  },
  {
   "voice": "en",
@@ -145,7 +145,7 @@
  },
  {
   "voice": "tr",
-  "text": "ananas"
+  "text": "ananaslar"
  },
  {
   "voice": "en",
@@ -157,7 +157,7 @@
  },
  {
   "voice": "tr",
-  "text": "portakal"
+  "text": "portakallar"
  },
  {
   "voice": "en",
@@ -169,7 +169,7 @@
  },
  {
   "voice": "tr",
-  "text": "hindistan cevizi"
+  "text": "hindistan cevizleri"
  },
  {
   "voice": "en",
@@ -181,7 +181,7 @@
  },
  {
   "voice": "tr",
-  "text": "domates"
+  "text": "domatesler"
  },
  {
   "voice": "en",
@@ -205,7 +205,7 @@
  },
  {
   "voice": "tr",
-  "text": "soğan"
+  "text": "soğanlar"
  },
  {
   "voice": "en",
@@ -217,7 +217,7 @@
  },
  {
   "voice": "tr",
-  "text": "mantar"
+  "text": "mantarlar"
  },
  {
   "voice": "en",
@@ -229,7 +229,7 @@
  },
  {
   "voice": "tr",
-  "text": "taze fasulye"
+  "text": "taze fasulyeler"
  },
  {
   "voice": "en",
@@ -241,7 +241,7 @@
  },
  {
   "voice": "tr",
-  "text": "patates"
+  "text": "patatesler"
  },
  {
   "voice": "en",
@@ -326,6 +326,14 @@
  {
   "voice": "tr",
   "text": "Merhaba! Ne istersin?"
+ },
+ {
+  "voice": "en",
+  "text": "Look at your shopping list. Ask the seller!"
+ },
+ {
+  "voice": "tr",
+  "text": "Alışveriş listene bak. Satıcıdan iste!"
  },
  {
   "voice": "alya",
@@ -713,7 +721,7 @@
  },
  {
   "voice": "en",
-  "text": "Ask me: what's my favourite vegetable?"
+  "text": "Ask me about my favourite vegetable!"
  },
  {
   "voice": "tr",
@@ -788,6 +796,10 @@
   "text": "pineapple"
  },
  {
+  "voice": "tr",
+  "text": "ananas"
+ },
+ {
   "voice": "en",
   "text": "favourite"
  },
@@ -808,12 +820,20 @@
   "text": "pear"
  },
  {
+  "voice": "tr",
+  "text": "armut"
+ },
+ {
   "voice": "en",
   "text": "peach"
  },
  {
   "voice": "slow",
   "text": "peach"
+ },
+ {
+  "voice": "tr",
+  "text": "şeftali"
  },
  {
   "voice": "en",
@@ -824,12 +844,20 @@
   "text": "tomato"
  },
  {
+  "voice": "tr",
+  "text": "domates"
+ },
+ {
   "voice": "en",
   "text": "mushroom"
  },
  {
   "voice": "slow",
   "text": "mushroom"
+ },
+ {
+  "voice": "tr",
+  "text": "mantar"
  },
  {
   "voice": "en",
@@ -1165,7 +1193,7 @@
  },
  {
   "voice": "en",
-  "text": "Ask your mum: what's her favourite fruit?"
+  "text": "Ask your mum about her favourite fruit!"
  },
  {
   "voice": "tr",
@@ -2257,7 +2285,7 @@
  },
  {
   "voice": "en",
-  "text": "Ask me: what do I do on Saturdays?"
+  "text": "Ask me about my Saturdays!"
  },
  {
   "voice": "tr",
@@ -2317,7 +2345,7 @@
  },
  {
   "voice": "en",
-  "text": "Ask me: is my bike new or old?"
+  "text": "Ask me about my bike!"
  },
  {
   "voice": "tr",
@@ -2729,11 +2757,11 @@
  },
  {
   "voice": "en",
-  "text": "Ask me: where is the lake?"
+  "text": "You can't find the lake. Ask me!"
  },
  {
   "voice": "tr",
-  "text": "Öğretmenine gölün nerede olduğunu sor."
+  "text": "Gölü bulamıyorsun. Öğretmenine gölün nerede olduğunu sor."
  },
  {
   "voice": "alya",
@@ -3050,10 +3078,6 @@
  {
   "voice": "tr",
   "text": "Sesli söyle! Sonra atışı yap!"
- },
- {
-  "voice": "tr",
-  "text": "domatesler"
  },
  {
   "voice": "en",
