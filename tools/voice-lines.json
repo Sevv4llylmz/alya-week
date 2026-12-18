@@ -1,0 +1,3062 @@
+[
+ {
+  "voice": "en",
+  "text": "Great!"
+ },
+ {
+  "voice": "en",
+  "text": "Super!"
+ },
+ {
+  "voice": "en",
+  "text": "Well done!"
+ },
+ {
+  "voice": "en",
+  "text": "Yes!"
+ },
+ {
+  "voice": "en",
+  "text": "Perfect!"
+ },
+ {
+  "voice": "en",
+  "text": "Hello, Alya! It's a big week. Let's play!"
+ },
+ {
+  "voice": "tr",
+  "text": "Merhaba Alya! Büyük bir hafta seni bekliyor. Hadi oynayalım!"
+ },
+ {
+  "voice": "en",
+  "text": "Choose a place on the map."
+ },
+ {
+  "voice": "tr",
+  "text": "Haritadan bir yer seç."
+ },
+ {
+  "voice": "en",
+  "text": "You did it! You won a star!"
+ },
+ {
+  "voice": "tr",
+  "text": "Başardın! Bir yıldız kazandın!"
+ },
+ {
+  "voice": "en",
+  "text": "Try again!"
+ },
+ {
+  "voice": "tr",
+  "text": "Tekrar dene!"
+ },
+ {
+  "voice": "en",
+  "text": "Look, listen and say. Tap the card for Turkish."
+ },
+ {
+  "voice": "tr",
+  "text": "Bak, dinle ve sesli söyle. Türkçesi için karta dokun."
+ },
+ {
+  "voice": "en",
+  "text": "Do you remember? Answer me!"
+ },
+ {
+  "voice": "tr",
+  "text": "Hatırlıyor musun? Önceki oyunlardan sorular! Cevabı seç."
+ },
+ {
+  "voice": "en",
+  "text": "Talk time! Answer me. Then listen to Alya."
+ },
+ {
+  "voice": "tr",
+  "text": "Konuşma zamanı! Önce kendi cevabını sesli söyle. Sonra düğmeye bas ve örnek cevabı dinle."
+ },
+ {
+  "voice": "en",
+  "text": "Listen and write the word."
+ },
+ {
+  "voice": "tr",
+  "text": "Kelimeyi dinle ve kutulara yaz. Sonra"
+ },
+ {
+  "voice": "en",
+  "text": "Check"
+ },
+ {
+  "voice": "tr",
+  "text": "düğmesine bas ve doğrusuyla karşılaştır. Turuncu harflere dikkat!"
+ },
+ {
+  "voice": "tr",
+  "text": "Söyledim"
+ },
+ {
+  "voice": "en",
+  "text": "Now you ask me!"
+ },
+ {
+  "voice": "tr",
+  "text": "Şimdi soruyu sen sor!"
+ },
+ {
+  "voice": "en",
+  "text": "Which one is right?"
+ },
+ {
+  "voice": "tr",
+  "text": "Hangisi doğru yazılmış?"
+ },
+ {
+  "voice": "en",
+  "text": "pears"
+ },
+ {
+  "voice": "slow",
+  "text": "pears"
+ },
+ {
+  "voice": "tr",
+  "text": "armut"
+ },
+ {
+  "voice": "en",
+  "text": "peaches"
+ },
+ {
+  "voice": "slow",
+  "text": "peaches"
+ },
+ {
+  "voice": "tr",
+  "text": "şeftali"
+ },
+ {
+  "voice": "en",
+  "text": "pineapples"
+ },
+ {
+  "voice": "slow",
+  "text": "pineapples"
+ },
+ {
+  "voice": "tr",
+  "text": "ananas"
+ },
+ {
+  "voice": "en",
+  "text": "oranges"
+ },
+ {
+  "voice": "slow",
+  "text": "oranges"
+ },
+ {
+  "voice": "tr",
+  "text": "portakal"
+ },
+ {
+  "voice": "en",
+  "text": "coconuts"
+ },
+ {
+  "voice": "slow",
+  "text": "coconuts"
+ },
+ {
+  "voice": "tr",
+  "text": "hindistan cevizi"
+ },
+ {
+  "voice": "en",
+  "text": "tomatoes"
+ },
+ {
+  "voice": "slow",
+  "text": "tomatoes"
+ },
+ {
+  "voice": "tr",
+  "text": "domates"
+ },
+ {
+  "voice": "en",
+  "text": "broccoli"
+ },
+ {
+  "voice": "slow",
+  "text": "broccoli"
+ },
+ {
+  "voice": "tr",
+  "text": "brokoli"
+ },
+ {
+  "voice": "en",
+  "text": "onions"
+ },
+ {
+  "voice": "slow",
+  "text": "onions"
+ },
+ {
+  "voice": "tr",
+  "text": "soğan"
+ },
+ {
+  "voice": "en",
+  "text": "mushrooms"
+ },
+ {
+  "voice": "slow",
+  "text": "mushrooms"
+ },
+ {
+  "voice": "tr",
+  "text": "mantar"
+ },
+ {
+  "voice": "en",
+  "text": "green beans"
+ },
+ {
+  "voice": "slow",
+  "text": "green beans"
+ },
+ {
+  "voice": "tr",
+  "text": "taze fasulye"
+ },
+ {
+  "voice": "en",
+  "text": "potatoes"
+ },
+ {
+  "voice": "slow",
+  "text": "potatoes"
+ },
+ {
+  "voice": "tr",
+  "text": "patates"
+ },
+ {
+  "voice": "en",
+  "text": "corn"
+ },
+ {
+  "voice": "slow",
+  "text": "corn"
+ },
+ {
+  "voice": "tr",
+  "text": "mısır"
+ },
+ {
+  "voice": "en",
+  "text": "Pears grow on trees."
+ },
+ {
+  "voice": "tr",
+  "text": "Armutlar ağaçta yetişir."
+ },
+ {
+  "voice": "en",
+  "text": "Corn grows on plants."
+ },
+ {
+  "voice": "tr",
+  "text": "Mısır bitkide yetişir."
+ },
+ {
+  "voice": "en",
+  "text": "Onions grow in the ground."
+ },
+ {
+  "voice": "tr",
+  "text": "Soğanlar toprağın altında yetişir."
+ },
+ {
+  "voice": "alya",
+  "text": "Pears are my favourite fruit."
+ },
+ {
+  "voice": "tr",
+  "text": "Armut en sevdiğim meyve."
+ },
+ {
+  "voice": "alya",
+  "text": "Corn is my favourite vegetable."
+ },
+ {
+  "voice": "tr",
+  "text": "Mısır en sevdiğim sebze."
+ },
+ {
+  "voice": "en",
+  "text": "This banana is new and fresh. Yummy!"
+ },
+ {
+  "voice": "tr",
+  "text": "Bu muz yeni ve taze. Nefis!"
+ },
+ {
+  "voice": "en",
+  "text": "This banana is old. Yuck!"
+ },
+ {
+  "voice": "tr",
+  "text": "Bu muz eski (bayat). Iyy!"
+ },
+ {
+  "voice": "en",
+  "text": "Fruit or vegetable? Where does it grow? Then go shopping!"
+ },
+ {
+  "voice": "tr",
+  "text": "Meyve mi sebze mi? Nerede yetişir? Sonra pazardan alışveriş yap!"
+ },
+ {
+  "voice": "en",
+  "text": "Hello! What would you like?"
+ },
+ {
+  "voice": "tr",
+  "text": "Merhaba! Ne istersin?"
+ },
+ {
+  "voice": "alya",
+  "text": "It's a fruit."
+ },
+ {
+  "voice": "tr",
+  "text": "Bu bir meyve."
+ },
+ {
+  "voice": "alya",
+  "text": "It's a vegetable."
+ },
+ {
+  "voice": "tr",
+  "text": "Bu bir sebze."
+ },
+ {
+  "voice": "en",
+  "text": "Is it a fruit or a vegetable?"
+ },
+ {
+  "voice": "tr",
+  "text": "Bu bir meyve mi, sebze mi?"
+ },
+ {
+  "voice": "en",
+  "text": "Where do pears grow?"
+ },
+ {
+  "voice": "tr",
+  "text": "Armutlar nerede yetişir?"
+ },
+ {
+  "voice": "alya",
+  "text": "Pears grow on trees."
+ },
+ {
+  "voice": "alya",
+  "text": "Pears grow in the ground."
+ },
+ {
+  "voice": "alya",
+  "text": "Pears grow on plants."
+ },
+ {
+  "voice": "en",
+  "text": "Where do onions grow?"
+ },
+ {
+  "voice": "tr",
+  "text": "Soğanlar nerede yetişir?"
+ },
+ {
+  "voice": "alya",
+  "text": "Onions grow in the ground."
+ },
+ {
+  "voice": "alya",
+  "text": "Onions grow on trees."
+ },
+ {
+  "voice": "alya",
+  "text": "Onions grow on plants."
+ },
+ {
+  "voice": "en",
+  "text": "Where do tomatoes grow?"
+ },
+ {
+  "voice": "tr",
+  "text": "Domatesler nerede yetişir?"
+ },
+ {
+  "voice": "alya",
+  "text": "Tomatoes grow on plants."
+ },
+ {
+  "voice": "tr",
+  "text": "Domatesler bitkide yetişir."
+ },
+ {
+  "voice": "alya",
+  "text": "Tomatoes grow in the ground."
+ },
+ {
+  "voice": "alya",
+  "text": "Tomatoes grow on trees."
+ },
+ {
+  "voice": "en",
+  "text": "Where do coconuts grow?"
+ },
+ {
+  "voice": "tr",
+  "text": "Hindistan cevizleri nerede yetişir?"
+ },
+ {
+  "voice": "alya",
+  "text": "Coconuts grow on trees."
+ },
+ {
+  "voice": "tr",
+  "text": "Hindistan cevizleri ağaçta yetişir."
+ },
+ {
+  "voice": "alya",
+  "text": "Coconuts grow on plants."
+ },
+ {
+  "voice": "alya",
+  "text": "Coconuts grow in the ground."
+ },
+ {
+  "voice": "alya",
+  "text": "Can I have three pears, please?"
+ },
+ {
+  "voice": "tr",
+  "text": "Üç armut alabilir miyim, lütfen?"
+ },
+ {
+  "voice": "alya",
+  "text": "Can I have two oranges, please?"
+ },
+ {
+  "voice": "tr",
+  "text": "İki portakal alabilir miyim, lütfen?"
+ },
+ {
+  "voice": "alya",
+  "text": "Can I have five potatoes, please?"
+ },
+ {
+  "voice": "tr",
+  "text": "Beş patates alabilir miyim, lütfen?"
+ },
+ {
+  "voice": "alya",
+  "text": "Can I have four mushrooms, please?"
+ },
+ {
+  "voice": "tr",
+  "text": "Dört mantar alabilir miyim, lütfen?"
+ },
+ {
+  "voice": "alya",
+  "text": "Can I have two pears, please?"
+ },
+ {
+  "voice": "alya",
+  "text": "Can I have three peaches, please?"
+ },
+ {
+  "voice": "alya",
+  "text": "Can I have two onions, please?"
+ },
+ {
+  "voice": "alya",
+  "text": "Can I have four oranges, please?"
+ },
+ {
+  "voice": "alya",
+  "text": "Can I have five tomatoes, please?"
+ },
+ {
+  "voice": "alya",
+  "text": "Can I have four potatoes, please?"
+ },
+ {
+  "voice": "alya",
+  "text": "Can I have four onions, please?"
+ },
+ {
+  "voice": "alya",
+  "text": "I have four mushrooms, please?"
+ },
+ {
+  "voice": "en",
+  "text": "Here you are!"
+ },
+ {
+  "voice": "tr",
+  "text": "Buyurun!"
+ },
+ {
+  "voice": "alya",
+  "text": "Thank you very much!"
+ },
+ {
+  "voice": "tr",
+  "text": "Çok teşekkür ederim!"
+ },
+ {
+  "voice": "en",
+  "text": "Oh, a pineapple! Is it yours?"
+ },
+ {
+  "voice": "tr",
+  "text": "Aa, bir ananas! Senin mi?"
+ },
+ {
+  "voice": "alya",
+  "text": "Yes, it's mine!"
+ },
+ {
+  "voice": "tr",
+  "text": "Evet, benim!"
+ },
+ {
+  "voice": "alya",
+  "text": "Yes, it's my!"
+ },
+ {
+  "voice": "alya",
+  "text": "Yes, I am mine!"
+ },
+ {
+  "voice": "en",
+  "text": "How do you feel?"
+ },
+ {
+  "voice": "tr",
+  "text": "Nasıl hissediyorsun?"
+ },
+ {
+  "voice": "alya",
+  "text": "I'm hungry."
+ },
+ {
+  "voice": "tr",
+  "text": "Açım."
+ },
+ {
+  "voice": "alya",
+  "text": "I'm cold."
+ },
+ {
+  "voice": "alya",
+  "text": "I'm tired."
+ },
+ {
+  "voice": "en",
+  "text": "Is this banana new or old?"
+ },
+ {
+  "voice": "tr",
+  "text": "Bu muz yeni mi, eski mi?"
+ },
+ {
+  "voice": "alya",
+  "text": "It's old. Yuck!"
+ },
+ {
+  "voice": "tr",
+  "text": "Eski. Iyy!"
+ },
+ {
+  "voice": "alya",
+  "text": "It's new."
+ },
+ {
+  "voice": "alya",
+  "text": "It's old. Yummy!"
+ },
+ {
+  "voice": "en",
+  "text": "Do you like peaches?"
+ },
+ {
+  "voice": "tr",
+  "text": "Şeftali sever misin?"
+ },
+ {
+  "voice": "alya",
+  "text": "Yes, I do!"
+ },
+ {
+  "voice": "tr",
+  "text": "Evet, severim!"
+ },
+ {
+  "voice": "alya",
+  "text": "Yes, I am!"
+ },
+ {
+  "voice": "alya",
+  "text": "Yes, it is!"
+ },
+ {
+  "voice": "en",
+  "text": "What colour is the broccoli?"
+ },
+ {
+  "voice": "tr",
+  "text": "Brokoli ne renk?"
+ },
+ {
+  "voice": "alya",
+  "text": "It's green."
+ },
+ {
+  "voice": "tr",
+  "text": "Yeşil."
+ },
+ {
+  "voice": "alya",
+  "text": "Yes, it is."
+ },
+ {
+  "voice": "alya",
+  "text": "It's orange."
+ },
+ {
+  "voice": "en",
+  "text": "Have you got any corn?"
+ },
+ {
+  "voice": "tr",
+  "text": "Hiç mısırın var mı?"
+ },
+ {
+  "voice": "alya",
+  "text": "Yes, I have."
+ },
+ {
+  "voice": "tr",
+  "text": "Evet, var."
+ },
+ {
+  "voice": "alya",
+  "text": "Yes, I do."
+ },
+ {
+  "voice": "alya",
+  "text": "Yes, I am."
+ },
+ {
+  "voice": "en",
+  "text": "What's your favourite fruit?"
+ },
+ {
+  "voice": "tr",
+  "text": "En sevdiğin meyve hangisi?"
+ },
+ {
+  "voice": "alya",
+  "text": "My favourite fruit is peaches."
+ },
+ {
+  "voice": "tr",
+  "text": "En sevdiğim meyve şeftali."
+ },
+ {
+  "voice": "en",
+  "text": "Are you hungry?"
+ },
+ {
+  "voice": "tr",
+  "text": "Acıktın mı?"
+ },
+ {
+  "voice": "alya",
+  "text": "Yes, I am. Can I have an apple, please?"
+ },
+ {
+  "voice": "tr",
+  "text": "Evet, acıktım. Bir elma alabilir miyim, lütfen?"
+ },
+ {
+  "voice": "en",
+  "text": "Do you want some broccoli?"
+ },
+ {
+  "voice": "tr",
+  "text": "Biraz brokoli ister misin?"
+ },
+ {
+  "voice": "alya",
+  "text": "No, thank you!"
+ },
+ {
+  "voice": "tr",
+  "text": "Hayır, teşekkür ederim!"
+ },
+ {
+  "voice": "en",
+  "text": "Ask me: what's my favourite vegetable?"
+ },
+ {
+  "voice": "tr",
+  "text": "Öğretmenine en sevdiği sebzeyi sor."
+ },
+ {
+  "voice": "alya",
+  "text": "What's your favourite vegetable?"
+ },
+ {
+  "voice": "tr",
+  "text": "En sevdiğin sebze hangisi?"
+ },
+ {
+  "voice": "en",
+  "text": "How many fruits and vegetables do you eat every day?"
+ },
+ {
+  "voice": "tr",
+  "text": "Her gün kaç tane meyve ve sebze yiyorsun?"
+ },
+ {
+  "voice": "alya",
+  "text": "I eat four every day."
+ },
+ {
+  "voice": "tr",
+  "text": "Her gün dört tane yerim."
+ },
+ {
+  "voice": "en",
+  "text": "Ask the shop for three pears."
+ },
+ {
+  "voice": "tr",
+  "text": "Pazarcıdan üç armut iste."
+ },
+ {
+  "voice": "en",
+  "text": "Is your bag new or old?"
+ },
+ {
+  "voice": "tr",
+  "text": "Çantan yeni mi, eski mi?"
+ },
+ {
+  "voice": "alya",
+  "text": "My bag is new."
+ },
+ {
+  "voice": "tr",
+  "text": "Çantam yeni."
+ },
+ {
+  "voice": "en",
+  "text": "vegetable"
+ },
+ {
+  "voice": "slow",
+  "text": "vegetable"
+ },
+ {
+  "voice": "tr",
+  "text": "sebze"
+ },
+ {
+  "voice": "en",
+  "text": "pineapple"
+ },
+ {
+  "voice": "slow",
+  "text": "pineapple"
+ },
+ {
+  "voice": "en",
+  "text": "favourite"
+ },
+ {
+  "voice": "slow",
+  "text": "favourite"
+ },
+ {
+  "voice": "tr",
+  "text": "en sevdiğim"
+ },
+ {
+  "voice": "en",
+  "text": "pear"
+ },
+ {
+  "voice": "slow",
+  "text": "pear"
+ },
+ {
+  "voice": "en",
+  "text": "peach"
+ },
+ {
+  "voice": "slow",
+  "text": "peach"
+ },
+ {
+  "voice": "en",
+  "text": "tomato"
+ },
+ {
+  "voice": "slow",
+  "text": "tomato"
+ },
+ {
+  "voice": "en",
+  "text": "mushroom"
+ },
+ {
+  "voice": "slow",
+  "text": "mushroom"
+ },
+ {
+  "voice": "en",
+  "text": "Roll the dice! What have you got?"
+ },
+ {
+  "voice": "tr",
+  "text": "Zarı at! Ne çıktı? Doğru cümleyi seç ve beslenme çantanı doldur."
+ },
+ {
+  "voice": "en",
+  "text": "Roll the dice!"
+ },
+ {
+  "voice": "tr",
+  "text": "Zarı at!"
+ },
+ {
+  "voice": "alya",
+  "text": "Here's my lunchbox. Yummy!"
+ },
+ {
+  "voice": "tr",
+  "text": "İşte beslenme çantam. Nefis!"
+ },
+ {
+  "voice": "en",
+  "text": "a lunchbox"
+ },
+ {
+  "voice": "tr",
+  "text": "beslenme çantası"
+ },
+ {
+  "voice": "en",
+  "text": "a sandwich"
+ },
+ {
+  "voice": "tr",
+  "text": "sandviç"
+ },
+ {
+  "voice": "en",
+  "text": "a drink"
+ },
+ {
+  "voice": "tr",
+  "text": "içecek"
+ },
+ {
+  "voice": "alya",
+  "text": "Hi, I'm Momo. I'm a monster."
+ },
+ {
+  "voice": "tr",
+  "text": "Merhaba, ben Momo. Ben bir canavarım."
+ },
+ {
+  "voice": "alya",
+  "text": "Here's my sandwich. I've got a plane, a train and a go-kart in it. Yummy!"
+ },
+ {
+  "voice": "tr",
+  "text": "İşte sandviçim. İçinde bir uçak, bir tren ve bir go-kart var. Nefis!"
+ },
+ {
+  "voice": "alya",
+  "text": "This is my mum."
+ },
+ {
+  "voice": "tr",
+  "text": "Bu benim annem."
+ },
+ {
+  "voice": "alya",
+  "text": "This is my dad."
+ },
+ {
+  "voice": "tr",
+  "text": "Bu benim babam."
+ },
+ {
+  "voice": "alya",
+  "text": "This is my grandma."
+ },
+ {
+  "voice": "tr",
+  "text": "Bu benim anneannem."
+ },
+ {
+  "voice": "alya",
+  "text": "This is my grandpa."
+ },
+ {
+  "voice": "tr",
+  "text": "Bu benim dedem."
+ },
+ {
+  "voice": "alya",
+  "text": "Sorry, no food."
+ },
+ {
+  "voice": "tr",
+  "text": "Üzgünüm, yiyecek yok."
+ },
+ {
+  "voice": "alya",
+  "text": "I've got a banana!"
+ },
+ {
+  "voice": "tr",
+  "text": "Bir muzum var!"
+ },
+ {
+  "voice": "alya",
+  "text": "I've got an apple!"
+ },
+ {
+  "voice": "tr",
+  "text": "Bir elmam var!"
+ },
+ {
+  "voice": "alya",
+  "text": "I've got a sandwich!"
+ },
+ {
+  "voice": "tr",
+  "text": "Bir sandviçim var!"
+ },
+ {
+  "voice": "alya",
+  "text": "I've got a pear!"
+ },
+ {
+  "voice": "tr",
+  "text": "Bir armudum var!"
+ },
+ {
+  "voice": "alya",
+  "text": "I've got a drink!"
+ },
+ {
+  "voice": "tr",
+  "text": "Bir içeceğim var!"
+ },
+ {
+  "voice": "alya",
+  "text": "I've got a apple!"
+ },
+ {
+  "voice": "alya",
+  "text": "I haven't got a sandwich!"
+ },
+ {
+  "voice": "alya",
+  "text": "I've got a peach!"
+ },
+ {
+  "voice": "alya",
+  "text": "I've got an pear!"
+ },
+ {
+  "voice": "en",
+  "text": "Who's this?"
+ },
+ {
+  "voice": "tr",
+  "text": "Bu kim?"
+ },
+ {
+  "voice": "alya",
+  "text": "It's my mum."
+ },
+ {
+  "voice": "alya",
+  "text": "It's my dad."
+ },
+ {
+  "voice": "alya",
+  "text": "She's my."
+ },
+ {
+  "voice": "alya",
+  "text": "It's my grandpa."
+ },
+ {
+  "voice": "alya",
+  "text": "It's my grandma."
+ },
+ {
+  "voice": "en",
+  "text": "What has Momo got in his sandwich?"
+ },
+ {
+  "voice": "tr",
+  "text": "Momo’nun sandviçinde ne var?"
+ },
+ {
+  "voice": "alya",
+  "text": "He's got a train!"
+ },
+ {
+  "voice": "tr",
+  "text": "Bir treni var!"
+ },
+ {
+  "voice": "alya",
+  "text": "He have got a train!"
+ },
+ {
+  "voice": "alya",
+  "text": "She's got a train!"
+ },
+ {
+  "voice": "en",
+  "text": "Is this lunchbox new?"
+ },
+ {
+  "voice": "tr",
+  "text": "Bu beslenme çantası yeni mi?"
+ },
+ {
+  "voice": "alya",
+  "text": "No, it isn't. It's old."
+ },
+ {
+  "voice": "tr",
+  "text": "Hayır, değil. Eski."
+ },
+ {
+  "voice": "alya",
+  "text": "Yes, it is. It's new."
+ },
+ {
+  "voice": "alya",
+  "text": "No, I don't."
+ },
+ {
+  "voice": "en",
+  "text": "Are you thirsty?"
+ },
+ {
+  "voice": "tr",
+  "text": "Susadın mı?"
+ },
+ {
+  "voice": "alya",
+  "text": "Yes, I am. Can I have some water, please?"
+ },
+ {
+  "voice": "tr",
+  "text": "Evet, susadım. Biraz su alabilir miyim, lütfen?"
+ },
+ {
+  "voice": "alya",
+  "text": "Yes, I do. Can I have some water, please?"
+ },
+ {
+  "voice": "alya",
+  "text": "Yes, I have. Here you are."
+ },
+ {
+  "voice": "en",
+  "text": "Whose lunchbox is this? Is it Mia's?"
+ },
+ {
+  "voice": "tr",
+  "text": "Bu kimin beslenme çantası? Mia’nın mı?"
+ },
+ {
+  "voice": "alya",
+  "text": "No, it isn't. It's mine!"
+ },
+ {
+  "voice": "tr",
+  "text": "Hayır, değil. Benim!"
+ },
+ {
+  "voice": "alya",
+  "text": "No, it isn't. It's my!"
+ },
+ {
+  "voice": "alya",
+  "text": "No, I'm not. It's me!"
+ },
+ {
+  "voice": "en",
+  "text": "What's in your lunchbox today?"
+ },
+ {
+  "voice": "tr",
+  "text": "Bugün beslenme çantanda ne var?"
+ },
+ {
+  "voice": "alya",
+  "text": "I've got a sandwich, an apple and some juice."
+ },
+ {
+  "voice": "tr",
+  "text": "Bir sandviçim, bir elmam ve biraz meyve suyum var."
+ },
+ {
+  "voice": "en",
+  "text": "Have you got a brother or a sister?"
+ },
+ {
+  "voice": "tr",
+  "text": "Erkek ya da kız kardeşin var mı?"
+ },
+ {
+  "voice": "alya",
+  "text": "No, I haven't. Or: Yes, I have. I've got a brother."
+ },
+ {
+  "voice": "tr",
+  "text": "Hayır, yok. Ya da: Evet, var. Bir erkek kardeşim var."
+ },
+ {
+  "voice": "en",
+  "text": "Who's your best friend?"
+ },
+ {
+  "voice": "tr",
+  "text": "En iyi arkadaşın kim?"
+ },
+ {
+  "voice": "alya",
+  "text": "My best friend is Mia."
+ },
+ {
+  "voice": "tr",
+  "text": "En iyi arkadaşım Mia."
+ },
+ {
+  "voice": "en",
+  "text": "Ask your mum: what's her favourite fruit?"
+ },
+ {
+  "voice": "tr",
+  "text": "Annene en sevdiği meyveyi sor."
+ },
+ {
+  "voice": "alya",
+  "text": "Mum, what's your favourite fruit?"
+ },
+ {
+  "voice": "tr",
+  "text": "Anne, en sevdiğin meyve hangisi?"
+ },
+ {
+  "voice": "en",
+  "text": "Make a monster sandwich! What's in it?"
+ },
+ {
+  "voice": "tr",
+  "text": "Bir canavar sandviçi yap! İçinde ne var?"
+ },
+ {
+  "voice": "alya",
+  "text": "I've got a ball, a doll and a car in it. Yummy!"
+ },
+ {
+  "voice": "tr",
+  "text": "İçinde bir top, bir oyuncak bebek ve bir araba var. Nefis!"
+ },
+ {
+  "voice": "en",
+  "text": "Is your lunchbox new or old?"
+ },
+ {
+  "voice": "tr",
+  "text": "Beslenme çantan yeni mi, eski mi?"
+ },
+ {
+  "voice": "alya",
+  "text": "My lunchbox is new."
+ },
+ {
+  "voice": "tr",
+  "text": "Beslenme çantam yeni."
+ },
+ {
+  "voice": "en",
+  "text": "Ask Grandma: how is she?"
+ },
+ {
+  "voice": "tr",
+  "text": "Anneannene nasıl olduğunu sor."
+ },
+ {
+  "voice": "alya",
+  "text": "Grandma, how are you?"
+ },
+ {
+  "voice": "tr",
+  "text": "Anneanne, nasılsın?"
+ },
+ {
+  "voice": "en",
+  "text": "sandwich"
+ },
+ {
+  "voice": "slow",
+  "text": "sandwich"
+ },
+ {
+  "voice": "en",
+  "text": "lunchbox"
+ },
+ {
+  "voice": "slow",
+  "text": "lunchbox"
+ },
+ {
+  "voice": "en",
+  "text": "monster"
+ },
+ {
+  "voice": "slow",
+  "text": "monster"
+ },
+ {
+  "voice": "tr",
+  "text": "canavar"
+ },
+ {
+  "voice": "en",
+  "text": "grandma"
+ },
+ {
+  "voice": "slow",
+  "text": "grandma"
+ },
+ {
+  "voice": "tr",
+  "text": "anneanne"
+ },
+ {
+  "voice": "en",
+  "text": "grandpa"
+ },
+ {
+  "voice": "slow",
+  "text": "grandpa"
+ },
+ {
+  "voice": "tr",
+  "text": "dede"
+ },
+ {
+  "voice": "en",
+  "text": "water"
+ },
+ {
+  "voice": "slow",
+  "text": "water"
+ },
+ {
+  "voice": "tr",
+  "text": "su"
+ },
+ {
+  "voice": "en",
+  "text": "brother"
+ },
+ {
+  "voice": "slow",
+  "text": "brother"
+ },
+ {
+  "voice": "tr",
+  "text": "erkek kardeş"
+ },
+ {
+  "voice": "en",
+  "text": "Monday"
+ },
+ {
+  "voice": "slow",
+  "text": "Monday"
+ },
+ {
+  "voice": "tr",
+  "text": "pazartesi"
+ },
+ {
+  "voice": "en",
+  "text": "Tuesday"
+ },
+ {
+  "voice": "slow",
+  "text": "Tuesday"
+ },
+ {
+  "voice": "tr",
+  "text": "salı"
+ },
+ {
+  "voice": "en",
+  "text": "Wednesday"
+ },
+ {
+  "voice": "slow",
+  "text": "Wednesday"
+ },
+ {
+  "voice": "tr",
+  "text": "çarşamba"
+ },
+ {
+  "voice": "en",
+  "text": "Thursday"
+ },
+ {
+  "voice": "slow",
+  "text": "Thursday"
+ },
+ {
+  "voice": "tr",
+  "text": "perşembe"
+ },
+ {
+  "voice": "en",
+  "text": "Friday"
+ },
+ {
+  "voice": "slow",
+  "text": "Friday"
+ },
+ {
+  "voice": "tr",
+  "text": "cuma"
+ },
+ {
+  "voice": "en",
+  "text": "Saturday"
+ },
+ {
+  "voice": "slow",
+  "text": "Saturday"
+ },
+ {
+  "voice": "tr",
+  "text": "cumartesi"
+ },
+ {
+  "voice": "en",
+  "text": "Sunday"
+ },
+ {
+  "voice": "slow",
+  "text": "Sunday"
+ },
+ {
+  "voice": "tr",
+  "text": "pazar"
+ },
+ {
+  "voice": "en",
+  "text": "go swimming"
+ },
+ {
+  "voice": "tr",
+  "text": "yüzmeye gitmek"
+ },
+ {
+  "voice": "en",
+  "text": "play football"
+ },
+ {
+  "voice": "tr",
+  "text": "futbol oynamak"
+ },
+ {
+  "voice": "en",
+  "text": "play computer games"
+ },
+ {
+  "voice": "tr",
+  "text": "bilgisayar oyunu oynamak"
+ },
+ {
+  "voice": "en",
+  "text": "play with toys"
+ },
+ {
+  "voice": "tr",
+  "text": "oyuncaklarla oynamak"
+ },
+ {
+  "voice": "en",
+  "text": "ride my bike"
+ },
+ {
+  "voice": "tr",
+  "text": "bisiklete binmek"
+ },
+ {
+  "voice": "en",
+  "text": "watch TV"
+ },
+ {
+  "voice": "tr",
+  "text": "televizyon izlemek"
+ },
+ {
+  "voice": "en",
+  "text": "sleep"
+ },
+ {
+  "voice": "tr",
+  "text": "uyumak"
+ },
+ {
+  "voice": "en",
+  "text": "play with friends"
+ },
+ {
+  "voice": "tr",
+  "text": "arkadaşlarla oynamak"
+ },
+ {
+  "voice": "en",
+  "text": "visit my grandma"
+ },
+ {
+  "voice": "tr",
+  "text": "anneanneyi ziyaret etmek"
+ },
+ {
+  "voice": "alya",
+  "text": "On Mondays I go swimming."
+ },
+ {
+  "voice": "tr",
+  "text": "Pazartesileri yüzmeye giderim."
+ },
+ {
+  "voice": "alya",
+  "text": "On Mondays I play football."
+ },
+ {
+  "voice": "tr",
+  "text": "Pazartesileri futbol oynarım."
+ },
+ {
+  "voice": "alya",
+  "text": "On Mondays I play computer games."
+ },
+ {
+  "voice": "tr",
+  "text": "Pazartesileri bilgisayar oyunu oynarım."
+ },
+ {
+  "voice": "alya",
+  "text": "On Mondays I play with toys."
+ },
+ {
+  "voice": "tr",
+  "text": "Pazartesileri oyuncaklarımla oynarım."
+ },
+ {
+  "voice": "alya",
+  "text": "On Mondays I ride my bike."
+ },
+ {
+  "voice": "tr",
+  "text": "Pazartesileri bisiklete binerim."
+ },
+ {
+  "voice": "alya",
+  "text": "On Mondays I watch TV."
+ },
+ {
+  "voice": "tr",
+  "text": "Pazartesileri televizyon izlerim."
+ },
+ {
+  "voice": "alya",
+  "text": "On Mondays I sleep."
+ },
+ {
+  "voice": "tr",
+  "text": "Pazartesileri uyurum."
+ },
+ {
+  "voice": "alya",
+  "text": "On Mondays I play with friends."
+ },
+ {
+  "voice": "tr",
+  "text": "Pazartesileri arkadaşlarımla oynarım."
+ },
+ {
+  "voice": "alya",
+  "text": "On Mondays I visit my grandma."
+ },
+ {
+  "voice": "tr",
+  "text": "Pazartesileri anneannemi ziyaret ederim."
+ },
+ {
+  "voice": "alya",
+  "text": "On Tuesdays I go swimming."
+ },
+ {
+  "voice": "tr",
+  "text": "Salıları yüzmeye giderim."
+ },
+ {
+  "voice": "alya",
+  "text": "On Tuesdays I play football."
+ },
+ {
+  "voice": "tr",
+  "text": "Salıları futbol oynarım."
+ },
+ {
+  "voice": "alya",
+  "text": "On Tuesdays I play computer games."
+ },
+ {
+  "voice": "tr",
+  "text": "Salıları bilgisayar oyunu oynarım."
+ },
+ {
+  "voice": "alya",
+  "text": "On Tuesdays I play with toys."
+ },
+ {
+  "voice": "tr",
+  "text": "Salıları oyuncaklarımla oynarım."
+ },
+ {
+  "voice": "alya",
+  "text": "On Tuesdays I ride my bike."
+ },
+ {
+  "voice": "tr",
+  "text": "Salıları bisiklete binerim."
+ },
+ {
+  "voice": "alya",
+  "text": "On Tuesdays I watch TV."
+ },
+ {
+  "voice": "tr",
+  "text": "Salıları televizyon izlerim."
+ },
+ {
+  "voice": "alya",
+  "text": "On Tuesdays I sleep."
+ },
+ {
+  "voice": "tr",
+  "text": "Salıları uyurum."
+ },
+ {
+  "voice": "alya",
+  "text": "On Tuesdays I play with friends."
+ },
+ {
+  "voice": "tr",
+  "text": "Salıları arkadaşlarımla oynarım."
+ },
+ {
+  "voice": "alya",
+  "text": "On Tuesdays I visit my grandma."
+ },
+ {
+  "voice": "tr",
+  "text": "Salıları anneannemi ziyaret ederim."
+ },
+ {
+  "voice": "alya",
+  "text": "On Wednesdays I go swimming."
+ },
+ {
+  "voice": "tr",
+  "text": "Çarşambaları yüzmeye giderim."
+ },
+ {
+  "voice": "alya",
+  "text": "On Wednesdays I play football."
+ },
+ {
+  "voice": "tr",
+  "text": "Çarşambaları futbol oynarım."
+ },
+ {
+  "voice": "alya",
+  "text": "On Wednesdays I play computer games."
+ },
+ {
+  "voice": "tr",
+  "text": "Çarşambaları bilgisayar oyunu oynarım."
+ },
+ {
+  "voice": "alya",
+  "text": "On Wednesdays I play with toys."
+ },
+ {
+  "voice": "tr",
+  "text": "Çarşambaları oyuncaklarımla oynarım."
+ },
+ {
+  "voice": "alya",
+  "text": "On Wednesdays I ride my bike."
+ },
+ {
+  "voice": "tr",
+  "text": "Çarşambaları bisiklete binerim."
+ },
+ {
+  "voice": "alya",
+  "text": "On Wednesdays I watch TV."
+ },
+ {
+  "voice": "tr",
+  "text": "Çarşambaları televizyon izlerim."
+ },
+ {
+  "voice": "alya",
+  "text": "On Wednesdays I sleep."
+ },
+ {
+  "voice": "tr",
+  "text": "Çarşambaları uyurum."
+ },
+ {
+  "voice": "alya",
+  "text": "On Wednesdays I play with friends."
+ },
+ {
+  "voice": "tr",
+  "text": "Çarşambaları arkadaşlarımla oynarım."
+ },
+ {
+  "voice": "alya",
+  "text": "On Wednesdays I visit my grandma."
+ },
+ {
+  "voice": "tr",
+  "text": "Çarşambaları anneannemi ziyaret ederim."
+ },
+ {
+  "voice": "alya",
+  "text": "On Thursdays I go swimming."
+ },
+ {
+  "voice": "tr",
+  "text": "Perşembeleri yüzmeye giderim."
+ },
+ {
+  "voice": "alya",
+  "text": "On Thursdays I play football."
+ },
+ {
+  "voice": "tr",
+  "text": "Perşembeleri futbol oynarım."
+ },
+ {
+  "voice": "alya",
+  "text": "On Thursdays I play computer games."
+ },
+ {
+  "voice": "tr",
+  "text": "Perşembeleri bilgisayar oyunu oynarım."
+ },
+ {
+  "voice": "alya",
+  "text": "On Thursdays I play with toys."
+ },
+ {
+  "voice": "tr",
+  "text": "Perşembeleri oyuncaklarımla oynarım."
+ },
+ {
+  "voice": "alya",
+  "text": "On Thursdays I ride my bike."
+ },
+ {
+  "voice": "tr",
+  "text": "Perşembeleri bisiklete binerim."
+ },
+ {
+  "voice": "alya",
+  "text": "On Thursdays I watch TV."
+ },
+ {
+  "voice": "tr",
+  "text": "Perşembeleri televizyon izlerim."
+ },
+ {
+  "voice": "alya",
+  "text": "On Thursdays I sleep."
+ },
+ {
+  "voice": "tr",
+  "text": "Perşembeleri uyurum."
+ },
+ {
+  "voice": "alya",
+  "text": "On Thursdays I play with friends."
+ },
+ {
+  "voice": "tr",
+  "text": "Perşembeleri arkadaşlarımla oynarım."
+ },
+ {
+  "voice": "alya",
+  "text": "On Thursdays I visit my grandma."
+ },
+ {
+  "voice": "tr",
+  "text": "Perşembeleri anneannemi ziyaret ederim."
+ },
+ {
+  "voice": "alya",
+  "text": "On Fridays I go swimming."
+ },
+ {
+  "voice": "tr",
+  "text": "Cumaları yüzmeye giderim."
+ },
+ {
+  "voice": "alya",
+  "text": "On Fridays I play football."
+ },
+ {
+  "voice": "tr",
+  "text": "Cumaları futbol oynarım."
+ },
+ {
+  "voice": "alya",
+  "text": "On Fridays I play computer games."
+ },
+ {
+  "voice": "tr",
+  "text": "Cumaları bilgisayar oyunu oynarım."
+ },
+ {
+  "voice": "alya",
+  "text": "On Fridays I play with toys."
+ },
+ {
+  "voice": "tr",
+  "text": "Cumaları oyuncaklarımla oynarım."
+ },
+ {
+  "voice": "alya",
+  "text": "On Fridays I ride my bike."
+ },
+ {
+  "voice": "tr",
+  "text": "Cumaları bisiklete binerim."
+ },
+ {
+  "voice": "alya",
+  "text": "On Fridays I watch TV."
+ },
+ {
+  "voice": "tr",
+  "text": "Cumaları televizyon izlerim."
+ },
+ {
+  "voice": "alya",
+  "text": "On Fridays I sleep."
+ },
+ {
+  "voice": "tr",
+  "text": "Cumaları uyurum."
+ },
+ {
+  "voice": "alya",
+  "text": "On Fridays I play with friends."
+ },
+ {
+  "voice": "tr",
+  "text": "Cumaları arkadaşlarımla oynarım."
+ },
+ {
+  "voice": "alya",
+  "text": "On Fridays I visit my grandma."
+ },
+ {
+  "voice": "tr",
+  "text": "Cumaları anneannemi ziyaret ederim."
+ },
+ {
+  "voice": "alya",
+  "text": "On Saturdays I go swimming."
+ },
+ {
+  "voice": "tr",
+  "text": "Cumartesileri yüzmeye giderim."
+ },
+ {
+  "voice": "alya",
+  "text": "On Saturdays I play football."
+ },
+ {
+  "voice": "tr",
+  "text": "Cumartesileri futbol oynarım."
+ },
+ {
+  "voice": "alya",
+  "text": "On Saturdays I play computer games."
+ },
+ {
+  "voice": "tr",
+  "text": "Cumartesileri bilgisayar oyunu oynarım."
+ },
+ {
+  "voice": "alya",
+  "text": "On Saturdays I play with toys."
+ },
+ {
+  "voice": "tr",
+  "text": "Cumartesileri oyuncaklarımla oynarım."
+ },
+ {
+  "voice": "alya",
+  "text": "On Saturdays I ride my bike."
+ },
+ {
+  "voice": "tr",
+  "text": "Cumartesileri bisiklete binerim."
+ },
+ {
+  "voice": "alya",
+  "text": "On Saturdays I watch TV."
+ },
+ {
+  "voice": "tr",
+  "text": "Cumartesileri televizyon izlerim."
+ },
+ {
+  "voice": "alya",
+  "text": "On Saturdays I sleep."
+ },
+ {
+  "voice": "tr",
+  "text": "Cumartesileri uyurum."
+ },
+ {
+  "voice": "alya",
+  "text": "On Saturdays I play with friends."
+ },
+ {
+  "voice": "tr",
+  "text": "Cumartesileri arkadaşlarımla oynarım."
+ },
+ {
+  "voice": "alya",
+  "text": "On Saturdays I visit my grandma."
+ },
+ {
+  "voice": "tr",
+  "text": "Cumartesileri anneannemi ziyaret ederim."
+ },
+ {
+  "voice": "alya",
+  "text": "On Sundays I go swimming."
+ },
+ {
+  "voice": "tr",
+  "text": "Pazarları yüzmeye giderim."
+ },
+ {
+  "voice": "alya",
+  "text": "On Sundays I play football."
+ },
+ {
+  "voice": "tr",
+  "text": "Pazarları futbol oynarım."
+ },
+ {
+  "voice": "alya",
+  "text": "On Sundays I play computer games."
+ },
+ {
+  "voice": "tr",
+  "text": "Pazarları bilgisayar oyunu oynarım."
+ },
+ {
+  "voice": "alya",
+  "text": "On Sundays I play with toys."
+ },
+ {
+  "voice": "tr",
+  "text": "Pazarları oyuncaklarımla oynarım."
+ },
+ {
+  "voice": "alya",
+  "text": "On Sundays I ride my bike."
+ },
+ {
+  "voice": "tr",
+  "text": "Pazarları bisiklete binerim."
+ },
+ {
+  "voice": "alya",
+  "text": "On Sundays I watch TV."
+ },
+ {
+  "voice": "tr",
+  "text": "Pazarları televizyon izlerim."
+ },
+ {
+  "voice": "alya",
+  "text": "On Sundays I sleep."
+ },
+ {
+  "voice": "tr",
+  "text": "Pazarları uyurum."
+ },
+ {
+  "voice": "alya",
+  "text": "On Sundays I play with friends."
+ },
+ {
+  "voice": "tr",
+  "text": "Pazarları arkadaşlarımla oynarım."
+ },
+ {
+  "voice": "alya",
+  "text": "On Sundays I visit my grandma."
+ },
+ {
+  "voice": "tr",
+  "text": "Pazarları anneannemi ziyaret ederim."
+ },
+ {
+  "voice": "alya",
+  "text": "That's my perfect week!"
+ },
+ {
+  "voice": "tr",
+  "text": "İşte benim mükemmel haftam!"
+ },
+ {
+  "voice": "alya",
+  "text": "My perfect week"
+ },
+ {
+  "voice": "tr",
+  "text": "Benim mükemmel haftam"
+ },
+ {
+  "voice": "en",
+  "text": "Put the days in order! Start with Monday."
+ },
+ {
+  "voice": "tr",
+  "text": "Günleri sıraya koy! Pazartesiden başla."
+ },
+ {
+  "voice": "en",
+  "text": "Go, play, ride or watch?"
+ },
+ {
+  "voice": "en",
+  "text": "go"
+ },
+ {
+  "voice": "en",
+  "text": "play"
+ },
+ {
+  "voice": "en",
+  "text": "ride"
+ },
+ {
+  "voice": "tr",
+  "text": "ya da"
+ },
+ {
+  "voice": "en",
+  "text": "watch"
+ },
+ {
+  "voice": "tr",
+  "text": "Hangisi doğru?"
+ },
+ {
+  "voice": "en",
+  "text": "Look at the week. What does Alya say?"
+ },
+ {
+  "voice": "tr",
+  "text": "Haftaya bak. Alya ne diyor? Doğru cümleyi seç."
+ },
+ {
+  "voice": "en",
+  "text": "Make your poem! Choose for every day."
+ },
+ {
+  "voice": "tr",
+  "text": "Kendi şiirini yaz! Her gün için ne yaptığını seç."
+ },
+ {
+  "voice": "en",
+  "text": "Read your poem aloud!"
+ },
+ {
+  "voice": "tr",
+  "text": "Şiirini sesli oku!"
+ },
+ {
+  "voice": "en",
+  "text": "Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday!"
+ },
+ {
+  "voice": "tr",
+  "text": "Pazartesi, salı, çarşamba, perşembe, cuma, cumartesi, pazar!"
+ },
+ {
+  "voice": "alya",
+  "text": "I go swimming on Mondays."
+ },
+ {
+  "voice": "alya",
+  "text": "I go swimming on Fridays."
+ },
+ {
+  "voice": "alya",
+  "text": "I play football on Mondays."
+ },
+ {
+  "voice": "alya",
+  "text": "I play football on Saturdays."
+ },
+ {
+  "voice": "alya",
+  "text": "I play football on Sundays."
+ },
+ {
+  "voice": "alya",
+  "text": "I go swimming on Saturdays."
+ },
+ {
+  "voice": "alya",
+  "text": "I ride my bike on Wednesdays."
+ },
+ {
+  "voice": "alya",
+  "text": "I ride my bike on Tuesdays."
+ },
+ {
+  "voice": "alya",
+  "text": "I watch TV on Wednesdays."
+ },
+ {
+  "voice": "alya",
+  "text": "I watch TV on Sundays."
+ },
+ {
+  "voice": "alya",
+  "text": "I watch TV on Saturdays."
+ },
+ {
+  "voice": "alya",
+  "text": "I play computer games on Sundays."
+ },
+ {
+  "voice": "alya",
+  "text": "I play computer games on Thursdays."
+ },
+ {
+  "voice": "alya",
+  "text": "I play computer games on Tuesdays."
+ },
+ {
+  "voice": "alya",
+  "text": "I play with toys on Thursdays."
+ },
+ {
+  "voice": "en",
+  "text": "What day is it today?"
+ },
+ {
+  "voice": "tr",
+  "text": "Bugün günlerden ne?"
+ },
+ {
+  "voice": "alya",
+  "text": "Today is Friday."
+ },
+ {
+  "voice": "tr",
+  "text": "Bugün cuma."
+ },
+ {
+  "voice": "alya",
+  "text": "Today Friday."
+ },
+ {
+  "voice": "alya",
+  "text": "It Friday is."
+ },
+ {
+  "voice": "en",
+  "text": "When do you play football?"
+ },
+ {
+  "voice": "tr",
+  "text": "Ne zaman futbol oynarsın?"
+ },
+ {
+  "voice": "alya",
+  "text": "On Saturdays."
+ },
+ {
+  "voice": "tr",
+  "text": "Cumartesileri."
+ },
+ {
+  "voice": "alya",
+  "text": "In Saturdays."
+ },
+ {
+  "voice": "alya",
+  "text": "At Saturdays."
+ },
+ {
+  "voice": "en",
+  "text": "Do you go to school on Sundays?"
+ },
+ {
+  "voice": "tr",
+  "text": "Pazar günleri okula gider misin?"
+ },
+ {
+  "voice": "alya",
+  "text": "No, I don't!"
+ },
+ {
+  "voice": "tr",
+  "text": "Hayır, gitmem!"
+ },
+ {
+  "voice": "alya",
+  "text": "No, I'm not!"
+ },
+ {
+  "voice": "alya",
+  "text": "No, it isn't!"
+ },
+ {
+  "voice": "en",
+  "text": "What do you do on Sundays?"
+ },
+ {
+  "voice": "tr",
+  "text": "Pazar günleri ne yaparsın?"
+ },
+ {
+  "voice": "alya",
+  "text": "I visit my grandma."
+ },
+ {
+  "voice": "tr",
+  "text": "Anneannemi ziyaret ederim."
+ },
+ {
+  "voice": "alya",
+  "text": "I visits my grandma."
+ },
+ {
+  "voice": "alya",
+  "text": "I am visit my grandma."
+ },
+ {
+  "voice": "en",
+  "text": "Is your bike new?"
+ },
+ {
+  "voice": "tr",
+  "text": "Bisikletin yeni mi?"
+ },
+ {
+  "voice": "alya",
+  "text": "Yes, it is. It's new!"
+ },
+ {
+  "voice": "tr",
+  "text": "Evet, yeni!"
+ },
+ {
+  "voice": "alya",
+  "text": "Yes, I do. It's new!"
+ },
+ {
+  "voice": "alya",
+  "text": "Yes, it is. It's old!"
+ },
+ {
+  "voice": "alya",
+  "text": "Thursday"
+ },
+ {
+  "voice": "en",
+  "text": "Listen! Which day?"
+ },
+ {
+  "voice": "alya",
+  "text": "Tuesday"
+ },
+ {
+  "voice": "alya",
+  "text": "Today"
+ },
+ {
+  "voice": "en",
+  "text": "What do you do on Saturdays?"
+ },
+ {
+  "voice": "tr",
+  "text": "Cumartesileri ne yaparsın?"
+ },
+ {
+  "voice": "alya",
+  "text": "I play with friends on Saturdays."
+ },
+ {
+  "voice": "en",
+  "text": "Ask me: what do I do on Saturdays?"
+ },
+ {
+  "voice": "tr",
+  "text": "Öğretmenine cumartesileri ne yaptığını sor."
+ },
+ {
+  "voice": "alya",
+  "text": "What do you do on Saturdays?"
+ },
+ {
+  "voice": "en",
+  "text": "I go swimming on Mondays. What about you?"
+ },
+ {
+  "voice": "tr",
+  "text": "Ben pazartesileri yüzmeye giderim. Ya sen?"
+ },
+ {
+  "voice": "alya",
+  "text": "I play tennis on Mondays."
+ },
+ {
+  "voice": "tr",
+  "text": "Ben pazartesileri tenis oynarım."
+ },
+ {
+  "voice": "en",
+  "text": "Grandma is calling! Say hello."
+ },
+ {
+  "voice": "tr",
+  "text": "Anneannen arıyor! Ona merhaba de."
+ },
+ {
+  "voice": "alya",
+  "text": "Hello, Grandma! How are you? See you on Sunday!"
+ },
+ {
+  "voice": "tr",
+  "text": "Merhaba anneanne! Nasılsın? Pazar günü görüşürüz!"
+ },
+ {
+  "voice": "en",
+  "text": "What's your favourite day?"
+ },
+ {
+  "voice": "tr",
+  "text": "En sevdiğin gün hangisi?"
+ },
+ {
+  "voice": "alya",
+  "text": "My favourite day is Saturday!"
+ },
+ {
+  "voice": "tr",
+  "text": "En sevdiğim gün cumartesi!"
+ },
+ {
+  "voice": "en",
+  "text": "Ask me: is my bike new or old?"
+ },
+ {
+  "voice": "tr",
+  "text": "Öğretmenine bisikletinin yeni mi eski mi olduğunu sor."
+ },
+ {
+  "voice": "alya",
+  "text": "Is your bike new or old?"
+ },
+ {
+  "voice": "tr",
+  "text": "Bisikletin yeni mi, eski mi?"
+ },
+ {
+  "voice": "en",
+  "text": "When do you help Mum in the kitchen?"
+ },
+ {
+  "voice": "tr",
+  "text": "Annene mutfakta ne zaman yardım edersin?"
+ },
+ {
+  "voice": "alya",
+  "text": "I help Mum on Sundays."
+ },
+ {
+  "voice": "tr",
+  "text": "Pazar günleri anneme yardım ederim."
+ },
+ {
+  "voice": "en",
+  "text": "swimming"
+ },
+ {
+  "voice": "slow",
+  "text": "swimming"
+ },
+ {
+  "voice": "tr",
+  "text": "yüzme"
+ },
+ {
+  "voice": "en",
+  "text": "football"
+ },
+ {
+  "voice": "slow",
+  "text": "football"
+ },
+ {
+  "voice": "tr",
+  "text": "futbol"
+ },
+ {
+  "voice": "en",
+  "text": "computer"
+ },
+ {
+  "voice": "slow",
+  "text": "computer"
+ },
+ {
+  "voice": "tr",
+  "text": "bilgisayar"
+ },
+ {
+  "voice": "alya",
+  "text": "Where's the lake? We're lost!"
+ },
+ {
+  "voice": "tr",
+  "text": "Göl nerede? Kaybolduk!"
+ },
+ {
+  "voice": "alya",
+  "text": "I don't know."
+ },
+ {
+  "voice": "tr",
+  "text": "Bilmiyorum."
+ },
+ {
+  "voice": "alya",
+  "text": "I've got an idea!"
+ },
+ {
+  "voice": "tr",
+  "text": "Bir fikrim var!"
+ },
+ {
+  "voice": "alya",
+  "text": "What? Wait and see!"
+ },
+ {
+  "voice": "tr",
+  "text": "Ne? Bekle ve gör!"
+ },
+ {
+  "voice": "alya",
+  "text": "This isn't much fun."
+ },
+ {
+  "voice": "tr",
+  "text": "Bu hiç eğlenceli değil."
+ },
+ {
+  "voice": "alya",
+  "text": "Come with me!"
+ },
+ {
+  "voice": "tr",
+  "text": "Benimle gel!"
+ },
+ {
+  "voice": "alya",
+  "text": "Here you are."
+ },
+ {
+  "voice": "tr",
+  "text": "Buyur. (Al, bu senin.)"
+ },
+ {
+  "voice": "alya",
+  "text": "Watch out!"
+ },
+ {
+  "voice": "tr",
+  "text": "Dikkat et!"
+ },
+ {
+  "voice": "alya",
+  "text": "Are you OK?"
+ },
+ {
+  "voice": "tr",
+  "text": "İyi misin?"
+ },
+ {
+  "voice": "alya",
+  "text": "Yippee!"
+ },
+ {
+  "voice": "tr",
+  "text": "Yaşasın!"
+ },
+ {
+  "voice": "alya",
+  "text": "Now I'm lost!"
+ },
+ {
+  "voice": "tr",
+  "text": "Şimdi de ben kayboldum!"
+ },
+ {
+  "voice": "en",
+  "text": "What do you say?"
+ },
+ {
+  "voice": "tr",
+  "text": "Ne dersin?"
+ },
+ {
+  "voice": "en",
+  "text": "Mia falls down."
+ },
+ {
+  "voice": "alya",
+  "text": "Wait and see."
+ },
+ {
+  "voice": "tr",
+  "text": "Buyur."
+ },
+ {
+  "voice": "en",
+  "text": "You give Mia an apple."
+ },
+ {
+  "voice": "en",
+  "text": "Mia gets an apple."
+ },
+ {
+  "voice": "alya",
+  "text": "We're lost!"
+ },
+ {
+  "voice": "en",
+  "text": "A ball is coming!"
+ },
+ {
+  "voice": "tr",
+  "text": "Kaybolduk!"
+ },
+ {
+  "voice": "en",
+  "text": "Where's the lake?"
+ },
+ {
+  "voice": "tr",
+  "text": "Göl nerede?"
+ },
+ {
+  "voice": "en",
+  "text": "You don't know."
+ },
+ {
+  "voice": "alya",
+  "text": "I don't no."
+ },
+ {
+  "voice": "alya",
+  "text": "I'm not know."
+ },
+ {
+  "voice": "en",
+  "text": "You think of a plan."
+ },
+ {
+  "voice": "alya",
+  "text": "I've got a idea!"
+ },
+ {
+  "voice": "alya",
+  "text": "I've an idea got!"
+ },
+ {
+  "voice": "en",
+  "text": "You are bored."
+ },
+ {
+  "voice": "en",
+  "text": "You know the way."
+ },
+ {
+  "voice": "alya",
+  "text": "Wait and see!"
+ },
+ {
+  "voice": "en",
+  "text": "You find the lake!"
+ },
+ {
+  "voice": "alya",
+  "text": "Can you help me, please?"
+ },
+ {
+  "voice": "tr",
+  "text": "Bana yardım eder misin, lütfen?"
+ },
+ {
+  "voice": "en",
+  "text": "You need help."
+ },
+ {
+  "voice": "alya",
+  "text": "Can you help I, please?"
+ },
+ {
+  "voice": "alya",
+  "text": "Here you are, please?"
+ },
+ {
+  "voice": "alya",
+  "text": "Can you say it again, please?"
+ },
+ {
+  "voice": "tr",
+  "text": "Tekrar söyler misin, lütfen?"
+ },
+ {
+  "voice": "en",
+  "text": "You don't understand the teacher."
+ },
+ {
+  "voice": "en",
+  "text": "How does Mia feel?"
+ },
+ {
+  "voice": "tr",
+  "text": "Mia nasıl hissediyor?"
+ },
+ {
+  "voice": "alya",
+  "text": "She's scared."
+ },
+ {
+  "voice": "tr",
+  "text": "Korkuyor."
+ },
+ {
+  "voice": "alya",
+  "text": "He's scared."
+ },
+ {
+  "voice": "alya",
+  "text": "She's happy."
+ },
+ {
+  "voice": "en",
+  "text": "Are you OK?"
+ },
+ {
+  "voice": "alya",
+  "text": "No, I'm not. I'm tired."
+ },
+ {
+  "voice": "tr",
+  "text": "Hayır, iyi değilim. Yorgunum."
+ },
+ {
+  "voice": "alya",
+  "text": "No, I don't. I'm tired."
+ },
+ {
+  "voice": "alya",
+  "text": "Yes, I'm not."
+ },
+ {
+  "voice": "en",
+  "text": "Where is the duck?"
+ },
+ {
+  "voice": "tr",
+  "text": "Ördek nerede?"
+ },
+ {
+  "voice": "alya",
+  "text": "It's in the mud."
+ },
+ {
+  "voice": "tr",
+  "text": "Çamurun içinde."
+ },
+ {
+  "voice": "alya",
+  "text": "It's under the mud."
+ },
+ {
+  "voice": "alya",
+  "text": "It's on the mud is."
+ },
+ {
+  "voice": "alya",
+  "text": "I don't know. We're lost!"
+ },
+ {
+  "voice": "tr",
+  "text": "Bilmiyorum. Kaybolduk!"
+ },
+ {
+  "voice": "alya",
+  "text": "It's my lake."
+ },
+ {
+  "voice": "en",
+  "text": "You're lost in the park. What do you say?"
+ },
+ {
+  "voice": "tr",
+  "text": "Parkta kayboldun. Ne dersin?"
+ },
+ {
+  "voice": "alya",
+  "text": "Excuse me. Can you help me, please? I'm lost."
+ },
+ {
+  "voice": "tr",
+  "text": "Affedersiniz. Bana yardım eder misiniz, lütfen? Kayboldum."
+ },
+ {
+  "voice": "en",
+  "text": "Your friend falls down. What do you say?"
+ },
+ {
+  "voice": "tr",
+  "text": "Arkadaşın düştü. Ne dersin?"
+ },
+ {
+  "voice": "alya",
+  "text": "Are you OK? Come with me."
+ },
+ {
+  "voice": "tr",
+  "text": "İyi misin? Benimle gel."
+ },
+ {
+  "voice": "en",
+  "text": "Mum gives you an apple. What do you say?"
+ },
+ {
+  "voice": "tr",
+  "text": "Annen sana bir elma veriyor. Ne dersin?"
+ },
+ {
+  "voice": "alya",
+  "text": "Thank you very much, Mum!"
+ },
+ {
+  "voice": "tr",
+  "text": "Çok teşekkür ederim, anne!"
+ },
+ {
+  "voice": "en",
+  "text": "You don't understand me. What do you say?"
+ },
+ {
+  "voice": "tr",
+  "text": "Öğretmenini anlamadın. Ne dersin?"
+ },
+ {
+  "voice": "en",
+  "text": "Ask me: where is the lake?"
+ },
+ {
+  "voice": "tr",
+  "text": "Öğretmenine gölün nerede olduğunu sor."
+ },
+ {
+  "voice": "alya",
+  "text": "Where's the lake?"
+ },
+ {
+  "voice": "en",
+  "text": "We're bored. Have you got an idea?"
+ },
+ {
+  "voice": "tr",
+  "text": "Sıkıldık. Bir fikrin var mı?"
+ },
+ {
+  "voice": "alya",
+  "text": "Yes! I've got an idea! Let's play football!"
+ },
+ {
+  "voice": "tr",
+  "text": "Evet! Bir fikrim var! Hadi futbol oynayalım!"
+ },
+ {
+  "voice": "en",
+  "text": "duck"
+ },
+ {
+  "voice": "slow",
+  "text": "duck"
+ },
+ {
+  "voice": "tr",
+  "text": "ördek"
+ },
+ {
+  "voice": "en",
+  "text": "mud"
+ },
+ {
+  "voice": "slow",
+  "text": "mud"
+ },
+ {
+  "voice": "tr",
+  "text": "çamur"
+ },
+ {
+  "voice": "en",
+  "text": "jump"
+ },
+ {
+  "voice": "slow",
+  "text": "jump"
+ },
+ {
+  "voice": "tr",
+  "text": "zıplamak"
+ },
+ {
+  "voice": "en",
+  "text": "sun"
+ },
+ {
+  "voice": "slow",
+  "text": "sun"
+ },
+ {
+  "voice": "tr",
+  "text": "güneş"
+ },
+ {
+  "voice": "en",
+  "text": "bus"
+ },
+ {
+  "voice": "slow",
+  "text": "bus"
+ },
+ {
+  "voice": "tr",
+  "text": "otobüs"
+ },
+ {
+  "voice": "en",
+  "text": "cup"
+ },
+ {
+  "voice": "slow",
+  "text": "cup"
+ },
+ {
+  "voice": "tr",
+  "text": "fincan"
+ },
+ {
+  "voice": "en",
+  "text": "mum"
+ },
+ {
+  "voice": "slow",
+  "text": "mum"
+ },
+ {
+  "voice": "tr",
+  "text": "anne"
+ },
+ {
+  "voice": "en",
+  "text": "bug"
+ },
+ {
+  "voice": "slow",
+  "text": "bug"
+ },
+ {
+  "voice": "tr",
+  "text": "böcek"
+ },
+ {
+  "voice": "en",
+  "text": "Mum jumps in the mud with the ducks."
+ },
+ {
+  "voice": "tr",
+  "text": "Annem ördeklerle çamurda zıplıyor."
+ },
+ {
+  "voice": "en",
+  "text": "The duck is in the sun."
+ },
+ {
+  "voice": "tr",
+  "text": "Ördek güneşte."
+ },
+ {
+  "voice": "en",
+  "text": "The bug is on the cup."
+ },
+ {
+  "voice": "tr",
+  "text": "Böcek fincanın üstünde."
+ },
+ {
+  "voice": "en",
+  "text": "What do you say? Choose the right words."
+ },
+ {
+  "voice": "tr",
+  "text": "Bu durumda ne dersin? Doğru cümleyi seç."
+ },
+ {
+  "voice": "en",
+  "text": "Listen to the u sound: duck, mud, jump!"
+ },
+ {
+  "voice": "en",
+  "text": "u"
+ },
+ {
+  "voice": "tr",
+  "text": "sesini dinle"
+ },
+ {
+  "voice": "en",
+  "text": "duck, mud, jump"
+ },
+ {
+  "voice": "tr",
+  "text": "Balonları sırayla patlat."
+ },
+ {
+  "voice": "en",
+  "text": "Make the sentence!"
+ },
+ {
+  "voice": "tr",
+  "text": "Kelimeleri vagonlara koy ve cümleyi kur!"
+ },
+ {
+  "voice": "en",
+  "text": "lake"
+ },
+ {
+  "voice": "slow",
+  "text": "lake"
+ },
+ {
+  "voice": "tr",
+  "text": "göl"
+ },
+ {
+  "voice": "en",
+  "text": "idea"
+ },
+ {
+  "voice": "slow",
+  "text": "idea"
+ },
+ {
+  "voice": "tr",
+  "text": "fikir"
+ },
+ {
+  "voice": "en",
+  "text": "lost"
+ },
+ {
+  "voice": "slow",
+  "text": "lost"
+ },
+ {
+  "voice": "tr",
+  "text": "kayıp"
+ },
+ {
+  "voice": "en",
+  "text": "thank"
+ },
+ {
+  "voice": "slow",
+  "text": "thank"
+ },
+ {
+  "voice": "tr",
+  "text": "teşekkür"
+ },
+ {
+  "voice": "en",
+  "text": "It's the final! Alya and Zoe. Answer right and score!"
+ },
+ {
+  "voice": "tr",
+  "text": "Final maçı başlıyor! Alya ile Zoe karşı karşıya. Doğru cevap ver, sayı at!"
+ },
+ {
+  "voice": "en",
+  "text": "First quarter!"
+ },
+ {
+  "voice": "tr",
+  "text": "Birinci çeyrek!"
+ },
+ {
+  "voice": "en",
+  "text": "Second quarter!"
+ },
+ {
+  "voice": "tr",
+  "text": "İkinci çeyrek!"
+ },
+ {
+  "voice": "en",
+  "text": "Third quarter!"
+ },
+ {
+  "voice": "tr",
+  "text": "Üçüncü çeyrek!"
+ },
+ {
+  "voice": "en",
+  "text": "Last quarter!"
+ },
+ {
+  "voice": "tr",
+  "text": "Son çeyrek!"
+ },
+ {
+  "voice": "en",
+  "text": "Two points for Alya!"
+ },
+ {
+  "voice": "tr",
+  "text": "Alya’ya iki sayı!"
+ },
+ {
+  "voice": "en",
+  "text": "Oh no! Zoe scores!"
+ },
+ {
+  "voice": "tr",
+  "text": "Eyvah! Zoe sayı attı!"
+ },
+ {
+  "voice": "en",
+  "text": "Alya wins! You are the champion!"
+ },
+ {
+  "voice": "tr",
+  "text": "Alya kazandı! Şampiyon sensin!"
+ },
+ {
+  "voice": "en",
+  "text": "Good game! Zoe wins this time. Try again!"
+ },
+ {
+  "voice": "tr",
+  "text": "Güzel maçtı! Bu sefer Zoe kazandı. Tekrar dene!"
+ },
+ {
+  "voice": "en",
+  "text": "Say it! Then shoot!"
+ },
+ {
+  "voice": "tr",
+  "text": "Sesli söyle! Sonra atışı yap!"
+ },
+ {
+  "voice": "tr",
+  "text": "domatesler"
+ },
+ {
+  "voice": "en",
+  "text": "What do you do on Mondays?"
+ },
+ {
+  "voice": "tr",
+  "text": "Pazartesileri ne yaparsın?"
+ },
+ {
+  "voice": "alya",
+  "text": "I play swimming on Mondays."
+ },
+ {
+  "voice": "alya",
+  "text": "I go swimming in Mondays."
+ }
+]
