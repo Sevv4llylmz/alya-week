@@ -1,4 +1,5 @@
-import { useEffect, useMemo, useState } from 'react'
+import { useEffect, useMemo, useRef, useState } from 'react'
+import { useFit } from '../fit'
 import { Check, Map as MapIcon, Mic, RotateCcw, Trophy, Volume2, X } from 'lucide-react'
 import { FINAL_Q, FINAL_TALK, FT, SPELLS, WHICH, type QA, type Spell, type Talk } from '../content'
 import { play, say, sfx } from '../audio'
@@ -27,6 +28,8 @@ function makeShots(): Shot[][] {
  * a wrong answer is a miss and Zoe scores (+2). She still finds the right answer before the next shot.
  */
 export function Final({ back, finish }: { back: () => void; finish: () => void }) {
+  const root = useRef<HTMLDivElement>(null)
+  useFit(root)
   const [shots, setShots] = useState(makeShots)
   const [started, setStarted] = useState(false)
   const [qi, setQi] = useState(0)
@@ -122,7 +125,7 @@ export function Final({ back, finish }: { back: () => void; finish: () => void }
   const win = alya > zoe
 
   return (
-    <div className="screen final-screen">
+    <div className="screen final-screen" ref={root}>
       <Bg name="basket-saha" />
       <Header line={line} back={back} n={5} title="Basketball Final · Basketbol Finali" pose={coach} />
       <div className="scoreboard" data-testid="score">

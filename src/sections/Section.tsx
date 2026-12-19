@@ -1,4 +1,5 @@
-import { createContext, useCallback, useContext, useEffect, useState, type ReactNode } from 'react'
+import { createContext, useCallback, useContext, useEffect, useRef, useState, type ReactNode } from 'react'
+import { useFit } from '../fit'
 import { Map as MapIcon, Star, Ticket } from 'lucide-react'
 import { SECTIONS, T, type Line, type SectionId } from '../content'
 import { Bg, Header, Steps, img, useSaved } from '../components/ui'
@@ -22,6 +23,8 @@ export function Section({ id, steps, back, finish }: { id: SectionId; steps: Ste
   const [saved, setSaved] = useSaved<number>('step-' + id, 0)
   const [at, setAt] = useState(Math.min(saved, steps.length - 1))
   const [won, setWon] = useState(false)
+  const root = useRef<HTMLDivElement>(null)
+  useFit(root)
   const step = steps[at]
   const [partLine, setPartLine] = useState<{ at: number; line: Line } | null>(null)
   const line = partLine && partLine.at === at ? partLine.line : step.line
@@ -33,7 +36,7 @@ export function Section({ id, steps, back, finish }: { id: SectionId; steps: Ste
     setSaved(k)
   }
   return (
-    <div className="screen">
+    <div className="screen" ref={root}>
       <Bg name={meta.bg} />
       <Header line={line} back={back} n={meta.n} title={`${meta.en} · ${meta.tr}`} />
       <div className="steps-row">

@@ -127,9 +127,9 @@
 .plus-two { position: absolute; left: 18%; top: 0; font: 700 clamp(40px, 7vh, 70px) var(--font-display); color: #ffd166; text-shadow: 0 4px 0 #6a4fa3; animation: pop .5s ease-out; }
 
 .final-q { position: relative; flex: 1 1 auto; min-height: 0; display: flex; flex-direction: column; align-items: center; justify-content: safe center; gap: 10px; padding: 12px 16px; overflow-y: auto; }
-.final-qa, .final-talk { display: flex; align-items: center; justify-content: center; gap: 18px; width: 100%; min-height: 0; }
+.final-qa, .final-talk { display: flex; align-items: center; justify-content: center; gap: 18px; width: 100%; flex: none; }
 .fq-pic { height: clamp(100px, 22vh, 220px); max-width: 34%; object-fit: contain; flex: none; }
-.fq-side { flex: 1 1 auto; min-width: 0; max-width: 620px; display: flex; flex-direction: column; align-items: center; gap: 10px; }
+.fq-side { flex: 1 1 auto; min-width: 0; max-width: calc(760px / var(--fit, 1)); display: flex; flex-direction: column; align-items: center; gap: 10px; }
 .final-q .options.words { min-width: 0; width: 100%; }
 .final-q .options.spell .opt-text { letter-spacing: .06em; }
 .final-next { position: absolute; right: 14px; bottom: 14px; }
@@ -183,3 +183,27 @@
 }
 
 .balloon-pic { height: clamp(56px, 11vmin, 110px); width: auto; object-fit: contain; filter: drop-shadow(0 4px 6px rgba(40,30,80,.25)); }
+
+/* writing that would not fit gets smaller by itself (src/fit.ts sets --fit) */
+.quiz-side > *, .talk-side > *, .dice-side > *, .final-qa > *, .final-talk > * { zoom: var(--fit, 1); }
+/* wide screens: the right side of the final's panel is kept free for "Next shot" */
+@media (min-width: 821px) and (orientation: landscape) {
+  .final-q:not(:has(.final-start)) { padding-right: 280px; }
+  .final-next { font-size: 24px; padding: 8px 20px; white-space: nowrap; }
+}
+.final-q .options.words { max-width: none; }
+.final-q { scrollbar-width: none; }
+.final-q::-webkit-scrollbar { display: none; }
+.final-talk .talk-model { padding: 8px 20px; }
+@media (min-width: 1400px) and (orientation: landscape) { .final-q:not(:has(.final-start)) { padding-left: 100px; } }
+@media (max-width: 820px), (orientation: portrait) { .fq-side { width: 100%; } }
+/* small phones: the picture sits beside the answers in the final, so the writing can stay bigger */
+@media (max-width: 820px) and (max-height: 700px) {
+  .final-qa, .final-talk { flex-direction: row; gap: 8px; }
+  .fq-pic { max-width: 24%; height: 12vh; }
+  .final-qa > .listen-big { width: 64px; padding: 8px; }
+  .final-q { padding: 8px 10px; gap: 6px; }
+  .final-next { font-size: 18px; padding: 4px 14px; }
+  .court { flex-basis: 15vh; }
+  .day-chip { padding: 4px 12px; }
+}
